@@ -315,7 +315,6 @@
             <span id="btn-es" class="lang-btn" onclick="changeLang('es')">ES</span>
         </div>
 
-        <!-- MÁSCARA APLICADA AO LOGO DA SIDEBAR -->
         <div class="sidebar-logo-container">
             <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
         </div>
@@ -633,6 +632,7 @@
                         <p class="es">Preparamos profesionales y empresas para recibir aportes de inversiones de diversos tipos e instituciones.</p>
                     </div>
                 </div>
+            </div>
             <div style="text-align: center; margin-top: 30px;">
                 <a href="https://wa.me/5511947879779?text=Olá! Quero iniciar minha carreira ou estruturar minha empresa com a BRANDING T." target="_blank" class="btn-urgente">
                     <i class="fab fa-whatsapp" style="margin-right: 10px;"></i> 
@@ -723,16 +723,14 @@
     <!-- BALÃO FLUTUANTE INDIQUE E GANHE -->
     <div class="indique-float" onclick="abrirModal('modal-indique')">
         <i class="fas fa-gift"></i>
-        <span class="pt">Indique e Ganhe</span>
-        <span class="en">Refer & Earn</span>
-        <span class="es">Recomiende y Gane</span>
+        <span class="pt">O seu networking vale fee</span>
+        <span class="en">Your networking is worth a fee</span>
+        <span class="es">Tu networking vale un fee</span>
     </div>
 
     <!-- MODAL CADASTRO OBRIGATÓRIO PARA O CRM (SUPABASE) -->
     <div class="modal-overlay" id="modal-cadastro">
         <div class="modal-content" style="text-align: center;">
-            
-            <!-- MÁSCARA APLICADA AO LOGO DA CAPTAÇÃO -->
             <div class="modal-logo-container">
                 <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
             </div>
@@ -761,32 +759,81 @@
         </div>
     </div>
 
-    <!-- MODAL INDIQUE E GANHE -->
-    <div class="modal-overlay" id="modal-indique" onclick="fecharModal(event)">
-        <div class="modal-content" style="text-align: center;">
-            <span class="close-modal" onclick="fecharModal(event)">&times;</span>
-            <h3 style="color: var(--cor-primaria);">
-                <i class="fas fa-gift" style="margin-right: 10px;"></i>
-                <span class="pt">Campanha Indique e Ganhe</span>
-                <span class="en">Refer & Earn Campaign</span>
-                <span class="es">Campaña Recomiende y Gane</span>
-            </h3>
-            <p style="font-size: 1.1rem; line-height: 1.8;">
+<!-- BALÃO FLUTUANTE INDIQUE E GANHE -->
+<div class="indique-float" onclick="abrirModal('modal-indique')">
+    <i class="fas fa-gift"></i>
+    <span class="pt">O seu networking vale fee</span>
+    <span class="en">Your networking is worth a fee</span>
+    <span class="es">Tu networking vale un fee</span>
+</div>
+
+<!-- MODAL CADASTRO OBRIGATÓRIO PARA O CRM (SUPABASE) -->
+<div class="modal-overlay" id="modal-cadastro">
+    <div class="modal-content" style="text-align: center;">
+        <div class="modal-logo-container">
+            <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
+        </div>
+        
+        <h3>
+            <span class="pt">Bem-vindo ao Ecossistema <span class="marca-destaque">TGROUP</span></span>
+            <span class="en">Welcome to the <span class="marca-destaque">TGROUP</span> Ecosystem</span>
+            <span class="es">Bienvenido al Ecosistema <span class="marca-destaque">TGROUP</span></span>
+        </h3>
+        <p style="margin-bottom: 25px;">
+            <span class="pt">Para acessar nossas soluções exclusivas, por favor, identifique-se abaixo.</span>
+            <span class="en">To access our exclusive solutions, please identify yourself below.</span>
+            <span class="es">Para acceder a nuestras soluciones exclusivas, por favor, identifíquese a continuación.</span>
+        </p>
+        <form class="form-cadastro" id="formLead" onsubmit="registrarAcesso(event)">
+            <input type="text" id="leadNome" class="form-input" placeholder="Nome Completo / Full Name" required>
+            <input type="email" id="leadEmail" class="form-input" placeholder="E-mail Corporativo / Corporate Email" required>
+            <input type="text" id="leadEmpresa" class="form-input" placeholder="Empresa / Company" required>
+            <input type="tel" id="leadWhatsapp" class="form-input" placeholder="WhatsApp" required>
+            <button type="submit" id="btnSubmitLead" class="form-btn">
+                <span class="pt">Acessar</span>
+                <span class="en">Unlock My Access</span>
+                <span class="es">Acceder</span>
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- MODAL INDIQUE E GANHE -->
+<div class="modal-overlay" id="modal-indique" onclick="fecharModal(event)">
+    <div class="modal-content" style="text-align: center;">
+        <span class="close-modal" onclick="fecharModal(event)">&times;</span>
+        <h3 style="color: var(--cor-primaria);">
+            <i class="fas fa-gift" style="margin-right: 10px;"></i>
+            <span class="pt">Campanha Indique e Ganhe</span>
+            <span class="en">Refer & Earn Campaign</span>
+            <span class="es">Campaña Recomiende y Gane</span>
+        </h3>
+        
+        <!-- TEXTO DIVIDIDO EM PARÁGRAFOS -->
+        <div style="font-size: 1.1rem; line-height: 1.8; text-align: center; color: var(--cor-texto-secundario);">
+            <p style="margin-bottom: 15px;">
+                <span class="pt">Amplie seu portfólio sem aportar investimento. Faça a conexão, nós aplicamos a solução para o cliente e você recebe fee.</span>
+                <span class="en">Expand your portfolio without investing capital. Make the connection, we apply the solution for the client, and you receive a fee.</span>
+                <span class="es">Amplíe su portafolio sin invertir capital. Haga la conexión, aplicamos la solución para el cliente y usted recibe un fee.</span>
+            </p>
+            <p>
                 <span class="pt">Empresas parceiras podem utilizar sua rede de contatos (network) para reduzir drasticamente os custos das suas próprias operações. Indique outras empresas para o nosso ecossistema e transforme sua influência em benefícios reais para o seu fluxo de caixa.</span>
                 <span class="en">Partner companies can use their network to drastically reduce the costs of their own operations. Refer other companies to our ecosystem and transform your influence into real benefits for your cash flow.</span>
                 <span class="es">Las empresas socias pueden utilizar su red de contactos para reducir drásticamente los costos de sus propias operaciones. Recomiende otras empresas a nuestro ecosistema y transforme su influencia en beneficios reales para su flujo de caja.</span>
             </p>
-            <div style="margin-top: 30px;">
-                <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20campanha%20Indique%20e%20Ganhe." target="_blank" class="btn-urgente" style="padding: 15px 30px; font-size: 1rem;">
-                    <i class="fab fa-whatsapp" style="margin-right: 10px;"></i>
-                    <span class="pt">Falar com Consultor sobre a Campanha</span>
-                    <span class="en">Speak with a Consultant about the Campaign</span>
-                    <span class="es">Hablar con un Consultor sobre la Campaña</span>
-                </a>
-            </div>
+        </div>
+        
+        <!-- BOTÃO COM O LINK DO WHATSAPP ATUALIZADO -->
+        <div style="margin-top: 30px;">
+            <a href="https://wa.me/5511947879779?text=Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20indica%C3%A7%C3%A3o%20de%20clientes" target="_blank" class="btn-urgente" style="padding: 15px 30px; font-size: 1rem;">
+                <i class="fab fa-whatsapp" style="margin-right: 10px;"></i>
+                <span class="pt">Falar com Consultor sobre a Campanha</span>
+                <span class="en">Speak with a Consultant about the Campaign</span>
+                <span class="es">Hablar con un Consultor sobre la Campaña</span>
+            </a>
         </div>
     </div>
-
+</div>
     <!-- OUTROS MODAIS -->
     <div class="modal-overlay" id="modal-termos" onclick="fecharModal(event)">
         <div class="modal-content">
@@ -927,8 +974,10 @@
         }
 
         function abrirModal(id) { 
-            document.getElementById(id).style.display = 'flex'; 
-            setTimeout(() => document.getElementById(id).style.opacity = 1, 10); 
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.style.display = 'flex'; 
+            setTimeout(() => el.style.opacity = 1, 10); 
         }
 
         function fecharModal(e) { 
@@ -951,33 +1000,48 @@
             btnSubmit.innerHTML = 'Processando...';
             btnSubmit.disabled = true;
 
-            const nome = document.getElementById('leadNome').value;
-            const email = document.getElementById('leadEmail').value;
-            const empresa = document.getElementById('leadEmpresa').value;
-            const whatsapp = document.getElementById('leadWhatsapp').value;
+            const payload = {
+                nome: document.getElementById('leadNome').value.trim(),
+                email: document.getElementById('leadEmail').value.trim(),
+                empresa: document.getElementById('leadEmpresa').value.trim(),
+                whatsapp: document.getElementById('leadWhatsapp').value.trim()
+            };
 
             const supabaseUrl = 'https://dfjvowvakrouxuvgdxzk.supabase.co'; 
-            const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRmanZvd3Zha3JvdXh1dmdkeHprIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyMzg2OTcsImV4cCI6MjEwNTgxNDY5N30.4jYCUyISwz07KvLruT_m1zOUXAzBKG6BJFM39aMlBL4';
+            const pubKey = 'sb_publishable_kJzVbILzvRaQHpOUZRUCVQ_0Mn5S9bQ';
+            const anonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRmanZvd3Zha3JvdXh1dmdkeHprIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyMzg2OTcsImV4cCI6MjEwNTgxNDY5N30.4jYCUyISwz07KvLruT_m1zOUXAzBKG6BJFM39aMlBL4';
 
             try {
-                const response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
+                let response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
                     method: 'POST',
                     headers: {
-                        'apikey': supabaseKey,
-                        'Authorization': `Bearer ${supabaseKey}`,
+                        'apikey': pubKey,
                         'Content-Type': 'application/json',
                         'Prefer': 'return=minimal'
                     },
-                    body: JSON.stringify({
-                        nome: nome,
-                        email: email,
-                        empresa: empresa,
-                        whatsapp: whatsapp
-                    })
+                    body: JSON.stringify(payload)
                 });
 
+                if (response.status === 401) {
+                    response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
+                        method: 'POST',
+                        headers: {
+                            'apikey': anonKey,
+                            'Authorization': `Bearer ${anonKey}`,
+                            'Content-Type': 'application/json',
+                            'Prefer': 'return=minimal'
+                        },
+                        body: JSON.stringify(payload)
+                    });
+                }
+
                 if (!response.ok) {
-                    throw new Error('Erro na comunicação com o banco de dados.');
+                    let msgErro = `Status HTTP ${response.status}`;
+                    try {
+                        const errData = await response.json();
+                        msgErro = errData.message || errData.hint || errData.details || JSON.stringify(errData);
+                    } catch (_) {}
+                    throw new Error(msgErro);
                 }
 
                 localStorage.setItem('tgroup_acesso_liberado', 'true');
@@ -987,8 +1051,8 @@
                 setTimeout(() => modal.style.display = 'none', 300);
 
             } catch (error) {
-                console.error(error);
-                alert('Ocorreu um erro ao registrar seu acesso. Por favor, tente novamente.');
+                console.error('Erro detalhado do Supabase:', error);
+                alert('Atenção (Detalhe Técnico do Supabase): ' + error.message);
                 btnSubmit.innerHTML = textoOriginal;
                 btnSubmit.disabled = false;
             }
