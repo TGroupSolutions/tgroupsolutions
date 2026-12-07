@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TGROUP SOLUTIONS | Ecossistema Tecnológico</title>
+    <meta name="description" content="TGroup Solutions — Ecossistema T: tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T para acelerar o lucro da sua empresa.">
+    <link rel="canonical" href="https://tgroupsolutions.com/">
+    <link rel="icon" type="image/png" href="TGROUP.png">
+    <meta property="og:title" content="TGROUP SOLUTIONS | Ecossistema Tecnológico">
+    <meta property="og:description" content="Tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T — seu lucro acelerado está aqui.">
+    <meta property="og:url" content="https://tgroupsolutions.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://tgroupsolutions.com/TGROUP.png">
+    <meta property="og:locale" content="pt_BR">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -328,6 +337,9 @@
             <li class="nav-item" id="nav-construt" onclick="carregarConteudo('construt')">CONSTRU T</li>
             <li class="nav-item" id="nav-homeclubt" onclick="carregarConteudo('homeclubt')">HOME CLUB T</li>
             <li class="nav-item" id="nav-brandt" onclick="carregarConteudo('brandt')">BRANDING T</li>
+            <li class="nav-item" onclick="abrirModal('modal-cadastro')">
+                <span class="pt">QUERO ACESSO</span><span class="en">GET ACCESS</span><span class="es">QUIERO ACCESO</span>
+            </li>
         </ul>
     </aside>
 
@@ -729,8 +741,9 @@
     </div>
 
     <!-- MODAL CADASTRO OBRIGATÓRIO PARA O CRM (SUPABASE) -->
-    <div class="modal-overlay" id="modal-cadastro">
+    <div class="modal-overlay" id="modal-cadastro" onclick="fecharModal(event)">
         <div class="modal-content" style="text-align: center;">
+            <span class="close-modal" onclick="fecharModal(event)">&times;</span>
             <div class="modal-logo-container">
                 <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
             </div>
@@ -756,6 +769,11 @@
                     <span class="es">Acceder</span>
                 </button>
             </form>
+            <p style="margin-top: 18px; font-size: 0.9rem;">
+                <a href="#" onclick="fecharCadastro(event)" style="color: #00843D; text-decoration: underline; cursor: pointer;"><span class="pt">Continuar sem cadastrar</span><span class="en">Continue without signing up</span><span class="es">Continuar sin registrarse</span></a>
+                <span style="color:#999;"> &middot; </span>
+                <a href="https://wa.me/5511947879779" target="_blank" style="color: #00843D; text-decoration: underline;"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
+            </p>
         </div>
     </div>
 
@@ -765,37 +783,6 @@
     <span class="pt">O seu networking vale fee</span>
     <span class="en">Your networking is worth a fee</span>
     <span class="es">Tu networking vale un fee</span>
-</div>
-
-<!-- MODAL CADASTRO OBRIGATÓRIO PARA O CRM (SUPABASE) -->
-<div class="modal-overlay" id="modal-cadastro">
-    <div class="modal-content" style="text-align: center;">
-        <div class="modal-logo-container">
-            <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
-        </div>
-        
-        <h3>
-            <span class="pt">Bem-vindo ao Ecossistema <span class="marca-destaque">TGROUP</span></span>
-            <span class="en">Welcome to the <span class="marca-destaque">TGROUP</span> Ecosystem</span>
-            <span class="es">Bienvenido al Ecosistema <span class="marca-destaque">TGROUP</span></span>
-        </h3>
-        <p style="margin-bottom: 25px;">
-            <span class="pt">Para acessar nossas soluções exclusivas, por favor, identifique-se abaixo.</span>
-            <span class="en">To access our exclusive solutions, please identify yourself below.</span>
-            <span class="es">Para acceder a nuestras soluciones exclusivas, por favor, identifíquese a continuación.</span>
-        </p>
-        <form class="form-cadastro" id="formLead" onsubmit="registrarAcesso(event)">
-            <input type="text" id="leadNome" class="form-input" placeholder="Nome Completo / Full Name" required>
-            <input type="email" id="leadEmail" class="form-input" placeholder="E-mail Corporativo / Corporate Email" required>
-            <input type="text" id="leadEmpresa" class="form-input" placeholder="Empresa / Company" required>
-            <input type="tel" id="leadWhatsapp" class="form-input" placeholder="WhatsApp" required>
-            <button type="submit" id="btnSubmitLead" class="form-btn">
-                <span class="pt">Acessar</span>
-                <span class="en">Unlock My Access</span>
-                <span class="es">Acceder</span>
-            </button>
-        </form>
-    </div>
 </div>
 
 <!-- MODAL INDIQUE E GANHE -->
@@ -984,12 +971,19 @@
             const modal = e.target.closest('.modal-overlay');
             if (!modal) return;
             
-            if (modal.id === 'modal-cadastro') return; 
 
             if (e.target.classList.contains('modal-overlay') || e.target.classList.contains('close-modal')) { 
                 modal.style.opacity = 0; 
                 setTimeout(() => modal.style.display = 'none', 300); 
             } 
+        }
+
+        function fecharCadastro(e) {
+            if (e) e.preventDefault();
+            const modal = document.getElementById('modal-cadastro');
+            if (!modal) return;
+            modal.style.opacity = 0;
+            setTimeout(() => modal.style.display = 'none', 300);
         }
 
         async function registrarAcesso(e) {
@@ -1051,20 +1045,19 @@
                 setTimeout(() => modal.style.display = 'none', 300);
 
             } catch (error) {
-                console.error('Erro detalhado do Supabase:', error);
-                alert('Atenção (Detalhe Técnico do Supabase): ' + error.message);
+                console.error('Erro ao registrar lead no Supabase:', error);
+                const modal = document.getElementById('modal-cadastro');
+                modal.style.opacity = 0;
+                setTimeout(() => modal.style.display = 'none', 300);
                 btnSubmit.innerHTML = textoOriginal;
                 btnSubmit.disabled = false;
+                alert('Não conseguimos registrar seus dados agora. Fale direto com a gente no WhatsApp: (11) 94787-9779 — https://wa.me/5511947879779');
             }
         }
 
         window.onload = () => {
             const hash = window.location.hash.replace('#', '');
             carregarConteudo(hash && dadosEcossistema['pt'][hash] ? hash : 'home');
-
-            if (!localStorage.getItem('tgroup_acesso_liberado')) {
-                abrirModal('modal-cadastro');
-            }
         };
     </script>
 </body>
