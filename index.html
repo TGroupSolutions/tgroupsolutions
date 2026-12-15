@@ -294,7 +294,9 @@
         .modal-logo-container { width: 130px; height: 130px; margin: 0 auto 20px auto; border-radius: 50%; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; background-color: #000; }
         .modal-logo-container img { width: 145%; height: 145%; object-fit: cover; }
 
-        .close-modal { position: absolute; top: 25px; right: 30px; font-size: 25px; cursor: pointer; color: #999; transition: 0.3s; }
+        .close-modal { position: absolute; top: 20px; right: 20px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 28px; line-height: 1; cursor: pointer; color: #000000; background: #FFFFFF; border: 2px solid #eeeeee; border-radius: 50%; transition: 0.3s; z-index: 2; }
+        .close-modal:hover { color: #00B050; border-color: #00B050; }
+        .close-modal:focus-visible { outline: 3px solid #00B050; outline-offset: 2px; }
         .close-modal:hover { color: var(--cor-texto); }
         .modal-content h3 { font-family: 'Montserrat', sans-serif; font-size: 1.8rem; margin-bottom: 20px; color: var(--cor-texto); }
         .modal-content p { color:#555; line-height: 1.8; margin-bottom: 15px; }
@@ -304,6 +306,15 @@
         .form-input:focus { border-color: var(--cor-primaria); box-shadow: 0 0 10px rgba(0, 132, 61, 0.2); }
         .form-btn { background: var(--cor-primaria); color: #fff; border: none; padding: 15px; border-radius: 10px; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.1rem; cursor: pointer; transition: 0.3s; text-transform: uppercase; margin-top: 10px; }
         .form-btn:hover { background: #006b31; transform: scale(1.02); }
+        .form-btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
+
+        /* MODAL DE CAPTACAO: acessibilidade + feedback (paleta #000000 / #FFFFFF / #00B050) */
+        .lead-field { text-align: left; }
+        .lead-field-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+        .lead-modal-link { color: #00B050; text-decoration: underline; cursor: pointer; }
+        .lead-feedback { display: none; margin-top: 15px; padding: 12px 15px; border-radius: 10px; font-size: 0.95rem; line-height: 1.5; text-align: left; }
+        .lead-feedback.success { display: block; border: 2px solid #00B050; color: #000000; background: #FFFFFF; }
+        .lead-feedback.error { display: block; border: 2px solid #000000; color: #000000; background: #FFFFFF; }
         
         @keyframes slideUpFade { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
         
@@ -351,7 +362,6 @@
     
 
         .nav-item a { color: inherit; text-decoration: none; display: block; }
-        .nav-item button.nav-quero-acesso { font: inherit; color: inherit; background: none; border: none; padding: 0; margin: 0; cursor: pointer; text-transform: inherit; text-align: inherit; display: block; width: 100%; }
         .lp-section { display: block !important; }
         .lp-extra { margin: 20px 60px 60px 60px; }
         .hero-text h1 span.pt, .hero-text h1 span.en, .hero-text h1 span.es { color: #000000; }
@@ -387,9 +397,6 @@
             <li class="nav-item"><a href="/construt">CONSTRU T</a></li>
             <li class="nav-item"><a href="/homeclubt">HOME CLUB T</a></li>
             <li class="nav-item"><a href="/brandingt">BRANDING T</a></li>
-            <li class="nav-item">
-                <button type="button" class="nav-quero-acesso" onclick="event.preventDefault(); abrirModal('modal-cadastro'); return false;"><span class="pt">QUERO ACESSO</span><span class="en">GET ACCESS</span><span class="es">QUIERO ACCESO</span></button>
-            </li>
         </ul>
     </aside>
 
@@ -459,14 +466,14 @@
     </div>
 
     <!-- MODAL CADASTRO OBRIGATÓRIO PARA O CRM (SUPABASE) -->
-    <div class="modal-overlay" id="modal-cadastro" onclick="fecharModal(event)">
+    <div class="modal-overlay" id="modal-cadastro" role="dialog" aria-modal="true" aria-labelledby="modal-cadastro-titulo" onclick="fecharModal(event)">
         <div class="modal-content" style="text-align: center;">
-            <span class="close-modal" onclick="fecharModal(event)">&times;</span>
+            <button type="button" class="close-modal" onclick="fecharCadastro(event)" aria-label="Fechar janela de cadastro">&times;</button>
             <div class="modal-logo-container">
                 <img src="/TGROUP.png" alt="Logo TGROUP SOLUTIONS">
             </div>
             
-            <h3>
+            <h3 id="modal-cadastro-titulo">
                 <span class="pt">Bem-vindo ao Ecossistema <span class="marca-destaque">TGROUP</span></span>
                 <span class="en">Welcome to the <span class="marca-destaque">TGROUP</span> Ecosystem</span>
                 <span class="es">Bienvenido al Ecosistema <span class="marca-destaque">TGROUP</span></span>
@@ -476,21 +483,34 @@
                 <span class="en">To access our exclusive solutions, please identify yourself below.</span>
                 <span class="es">Para acceder a nuestras soluciones exclusivas, por favor, identifíquese a continuación.</span>
             </p>
-            <form class="form-cadastro" id="formLead" onsubmit="registrarAcesso(event)">
-                <input type="text" id="leadNome" class="form-input" placeholder="Nome Completo / Full Name" required>
-                <input type="email" id="leadEmail" class="form-input" placeholder="E-mail Corporativo / Corporate Email" required>
-                <input type="text" id="leadEmpresa" class="form-input" placeholder="Empresa / Company" required>
-                <input type="tel" id="leadWhatsapp" class="form-input" placeholder="WhatsApp" required>
+            <form class="form-cadastro" id="formLead" onsubmit="registrarAcesso(event)" novalidate>
+                <div class="lead-field">
+                    <label class="lead-field-label" for="leadNome">Nome Completo</label>
+                    <input type="text" id="leadNome" name="nome" class="form-input" placeholder="Nome Completo / Full Name" autocomplete="name" required>
+                </div>
+                <div class="lead-field">
+                    <label class="lead-field-label" for="leadEmail">E-mail Corporativo</label>
+                    <input type="email" id="leadEmail" name="email" class="form-input" placeholder="E-mail Corporativo / Corporate Email" autocomplete="email" inputmode="email" required>
+                </div>
+                <div class="lead-field">
+                    <label class="lead-field-label" for="leadEmpresa">Empresa</label>
+                    <input type="text" id="leadEmpresa" name="empresa" class="form-input" placeholder="Empresa / Company" autocomplete="organization" required>
+                </div>
+                <div class="lead-field">
+                    <label class="lead-field-label" for="leadWhatsapp">WhatsApp</label>
+                    <input type="tel" id="leadWhatsapp" name="whatsapp" class="form-input" placeholder="WhatsApp" autocomplete="tel" inputmode="tel" required>
+                </div>
                 <button type="submit" id="btnSubmitLead" class="form-btn">
                     <span class="pt">Acessar</span>
                     <span class="en">Unlock My Access</span>
                     <span class="es">Acceder</span>
                 </button>
             </form>
+            <div id="leadFeedback" class="lead-feedback" role="status" aria-live="polite"></div>
             <p style="margin-top: 18px; font-size: 0.9rem;">
-                <a href="#" onclick="fecharCadastro(event)" style="color: #00843D; text-decoration: underline; cursor: pointer;"><span class="pt">Continuar sem cadastrar</span><span class="en">Continue without signing up</span><span class="es">Continuar sin registrarse</span></a>
+                <a href="#" onclick="fecharCadastro(event)" class="lead-modal-link"><span class="pt">Continuar sem cadastrar</span><span class="en">Continue without signing up</span><span class="es">Continuar sin registrarse</span></a>
                 <span style="color:#999;"> &middot; </span>
-                <a href="https://wa.me/5511947879779" target="_blank" style="color: #00843D; text-decoration: underline;"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
+                <a href="https://wa.me/5511947879779" target="_blank" class="lead-modal-link" rel="noopener"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
             </p>
         </div>
     </div>
@@ -587,38 +607,80 @@ function abrirModal(id) {
             setTimeout(() => el.style.opacity = 1, 10); 
         }
 
-function fecharModal(e) { 
+function fecharModal(e) {
             const modal = e.target.closest('.modal-overlay');
             if (!modal) return;
-            
-
-            if (e.target.classList.contains('modal-overlay') || e.target.classList.contains('close-modal')) { 
-                modal.style.opacity = 0; 
-                setTimeout(() => modal.style.display = 'none', 300); 
-            } 
+            if (e.target.classList.contains('modal-overlay') || e.target.classList.contains('close-modal')) {
+                if (modal.id === 'modal-cadastro') {
+                    marcarModalVisto();
+                }
+                modal.style.opacity = 0;
+                setTimeout(() => modal.style.display = 'none', 300);
+            }
         }
 
 function fecharCadastro(e) {
             if (e) e.preventDefault();
+            marcarModalVisto();
             const modal = document.getElementById('modal-cadastro');
             if (!modal) return;
             modal.style.opacity = 0;
             setTimeout(() => modal.style.display = 'none', 300);
         }
 
+const LEAD_SESSION_KEY = 'tgroup_modal_cadastro_visto';
+
+function marcarModalVisto() {
+            try { sessionStorage.setItem(LEAD_SESSION_KEY, 'true'); } catch (_) {}
+        }
+
+function modalJaVisto() {
+            try { return sessionStorage.getItem(LEAD_SESSION_KEY) === 'true'; } catch (_) { return false; }
+        }
+
+function ehCrawler() {
+            if (navigator.webdriver) return true;
+            const ua = (navigator.userAgent || '').toLowerCase();
+            return ['googlebot', 'bingbot', 'gptbot', 'oai-searchbot', 'chatgpt-user', 'perplexitybot'].some(function (u) { return ua.indexOf(u) !== -1; });
+        }
+
+function mostrarFeedbackLead(tipo, mensagem) {
+            const feedback = document.getElementById('leadFeedback');
+            if (!feedback) return;
+            feedback.className = tipo ? 'lead-feedback ' + tipo : 'lead-feedback';
+            feedback.textContent = mensagem;
+        }
+
+document.addEventListener('keydown', function (e) {
+            if (e.key !== 'Escape') return;
+            const modal = document.getElementById('modal-cadastro');
+            if (modal && modal.style.display === 'flex') {
+                fecharCadastro(e);
+            }
+        });
+
+
 async function registrarAcesso(e) {
             e.preventDefault(); 
             
             const btnSubmit = document.getElementById('btnSubmitLead');
             const textoOriginal = btnSubmit.innerHTML;
+            const nome = document.getElementById('leadNome').value.trim();
+            const email = document.getElementById('leadEmail').value.trim();
+            const empresa = document.getElementById('leadEmpresa').value.trim();
+            const whatsapp = document.getElementById('leadWhatsapp').value.trim();
+            if (!nome || !email || !empresa || !whatsapp) {
+                mostrarFeedbackLead('error', 'Por favor, preencha todos os campos para continuar.');
+                return;
+            }
             btnSubmit.innerHTML = 'Processando...';
             btnSubmit.disabled = true;
-
+            mostrarFeedbackLead('', '');
             const payload = {
-                nome: document.getElementById('leadNome').value.trim(),
-                email: document.getElementById('leadEmail').value.trim(),
-                empresa: document.getElementById('leadEmpresa').value.trim(),
-                whatsapp: document.getElementById('leadWhatsapp').value.trim()
+                nome: nome,
+                email: email,
+                empresa: empresa,
+                whatsapp: whatsapp
             };
 
             const supabaseUrl = 'https://dfjvowvakrouxuvgdxzk.supabase.co'; 
@@ -650,31 +712,50 @@ async function registrarAcesso(e) {
                 }
 
                 if (!response.ok) {
-                    let msgErro = `Status HTTP ${response.status}`;
-                    try {
-                        const errData = await response.json();
-                        msgErro = errData.message || errData.hint || errData.details || JSON.stringify(errData);
-                    } catch (_) {}
+                    let errData = null;
+                    try { errData = await response.json(); } catch (_) {}
+                    const codErro = errData ? String(errData.code || '') : '';
+                    const msgErro = (errData && (errData.message || errData.hint || errData.details)) || `Status HTTP ${response.status}`;
+                    if (response.status === 409 || codErro === '23505') {
+                        marcarModalVisto();
+                        try { localStorage.setItem('tgroup_acesso_liberado', 'true'); } catch (_) {}
+                        btnSubmit.innerHTML = 'Concluído!';
+                        mostrarFeedbackLead('success', 'Este e-mail já está cadastrado. Acesso liberado — bem-vindo de volta ao Ecossistema TGROUP!');
+                        setTimeout(function () { fecharCadastro(null); }, 1800);
+                        return;
+                    }
                     throw new Error(msgErro);
                 }
 
-                localStorage.setItem('tgroup_acesso_liberado', 'true');
-                
-                const modal = document.getElementById('modal-cadastro');
-                modal.style.opacity = 0;
-                setTimeout(() => modal.style.display = 'none', 300);
+                marcarModalVisto();
+                try { localStorage.setItem('tgroup_acesso_liberado', 'true'); } catch (_) {}
+                btnSubmit.innerHTML = 'Concluído!';
+                mostrarFeedbackLead('success', 'Cadastro realizado com sucesso! Bem-vindo ao Ecossistema TGROUP.');
+                setTimeout(function () { fecharCadastro(null); }, 1800);
 
             } catch (error) {
                 console.error('Erro ao registrar lead no Supabase:', error);
-                const modal = document.getElementById('modal-cadastro');
-                modal.style.opacity = 0;
-                setTimeout(() => modal.style.display = 'none', 300);
                 btnSubmit.innerHTML = textoOriginal;
                 btnSubmit.disabled = false;
-                alert('Não conseguimos registrar seus dados agora. Fale direto com a gente no WhatsApp: (11) 94787-9779 — https://wa.me/5511947879779');
+                mostrarFeedbackLead('error', 'Não conseguimos registrar seus dados agora. Tente novamente em instantes ou fale com a gente no WhatsApp: (11) 94787-9779.');
             }
         }
 
+// Abertura automática do modal de captação (apenas visitantes humanos, uma vez por sessão)
+        (function () {
+            function agendarAbertura() {
+                if (ehCrawler() || modalJaVisto()) return;
+                setTimeout(function () {
+                    if (ehCrawler() || modalJaVisto()) return;
+                    abrirModal('modal-cadastro');
+                }, 600);
+            }
+            if (document.readyState === 'complete') {
+                agendarAbertura();
+            } else {
+                window.addEventListener('load', agendarAbertura);
+            }
+        })();
         // Compatibilidade com URLs antigas com hash antigo: redireciona para as paginas reais
         (function () {
             var map = { payt: '/payment', payment: '/payment', imobt: '/imobt', 'imob-t': '/imobt', construt: '/construt', 'constru-t': '/construt', homeclubt: '/homeclubt', 'home-club-t': '/homeclubt', brandt: '/brandingt', 'branding-t': '/brandingt' };
