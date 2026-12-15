@@ -414,6 +414,7 @@
     
 
         .nav-item a { color: inherit; text-decoration: none; display: block; }
+        .nav-item button.nav-quero-acesso { font: inherit; color: inherit; background: none; border: none; padding: 0; margin: 0; cursor: pointer; text-transform: inherit; text-align: inherit; display: block; width: 100%; }
         .lp-section { display: block !important; }
         .lp-extra { margin: 20px 60px 60px 60px; }
         .hero-text h1 span.pt, .hero-text h1 span.en, .hero-text h1 span.es { color: var(--cor-texto); }
@@ -448,8 +449,8 @@
             <li class="nav-item active"><a href="/construt">CONSTRU T</a></li>
             <li class="nav-item"><a href="/homeclubt">HOME CLUB T</a></li>
             <li class="nav-item"><a href="/brandingt">BRANDING T</a></li>
-            <li class="nav-item" onclick="abrirModal('modal-cadastro')">
-                <span class="pt">QUERO ACESSO</span><span class="en">GET ACCESS</span><span class="es">QUIERO ACCESO</span>
+            <li class="nav-item">
+                <button type="button" class="nav-quero-acesso" onclick="event.preventDefault(); abrirModal('modal-cadastro'); return false;"><span class="pt">QUERO ACESSO</span><span class="en">GET ACCESS</span><span class="es">QUIERO ACCESO</span></button>
             </li>
         </ul>
     </aside>
@@ -632,7 +633,7 @@
                     </div>
                     <div class="construt-cta-box-acoes">
                         <a href="https://wa.me/5511947879779?text=Olá! Quero solicitar um orçamento com a CONSTRU T, com análise de viabilidade técnica e cronograma de obra." target="_blank" class="btn-construt-whatsapp"><i class="fab fa-whatsapp" style="margin-right: 10px;"></i><span class="pt">Solicitar Orçamento no WhatsApp</span><span class="en">Request a Quote on WhatsApp</span><span class="es">Solicitar Presupuesto por WhatsApp</span></a>
-                        <a href="#" onclick="abrirModal('modal-cadastro'); return false;" class="btn-construt-secundario"><span class="pt">Quero Acesso / Cadastrar</span><span class="en">Get Access / Sign Up</span><span class="es">Quiero Acceso / Registrarme</span></a>
+                        <a href="#" onclick="event.preventDefault(); abrirModal('modal-cadastro'); return false;" class="btn-construt-secundario"><span class="pt">Quero Acesso / Cadastrar</span><span class="en">Get Access / Sign Up</span><span class="es">Quiero Acceso / Registrarme</span></a>
                         <a class="cta-contato" href="https://wa.me/5511947879779?text=Olá! Quero solicitar um orçamento com a CONSTRU T, com análise de viabilidade técnica e cronograma de obra." target="_blank"><i class="fab fa-whatsapp" style="margin-right: 8px;"></i>+55 11 94787-9779</a>
                         <a class="cta-contato" href="mailto:tgroupsolutions.br@gmail.com"><i class="fas fa-envelope" style="margin-right: 8px;"></i>tgroupsolutions.br@gmail.com</a>
                     </div>
