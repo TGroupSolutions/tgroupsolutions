@@ -8,16 +8,57 @@
     <link rel="canonical" href="https://tgroupsolutions.com/">
     <link rel="icon" type="image/png" href="TGROUP.png">
     <meta property="og:title" content="TGROUP SOLUTIONS | Ecossistema Tecnológico">
-    <meta property="og:description" content="Tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T — seu lucro acelerado está aqui.">
+    <meta property="og:description" content="TGroup Solutions — Ecossistema T: tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T para acelerar o lucro da sua empresa.">
     <meta property="og:url" content="https://tgroupsolutions.com/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://tgroupsolutions.com/TGROUP.png">
     <meta property="og:locale" content="pt_BR">
-    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TGROUP SOLUTIONS | Ecossistema Tecnológico">
+    <meta name="twitter:description" content="TGroup Solutions — Ecossistema T: tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T para acelerar o lucro da sua empresa.">
+    <meta name="twitter:image" content="https://tgroupsolutions.com/TGROUP.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "urn:tgroupsolutions:organization",
+            "name": "TGROUP SOLUTIONS",
+            "url": "https://tgroupsolutions.com/",
+            "logo": "https://tgroupsolutions.com/TGROUP.png",
+            "email": "tgroupsolutions.br@gmail.com",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+55-11-94787-9779",
+                "contactType": "sales",
+                "areaServed": "BR",
+                "availableLanguage": [
+                    "pt-BR",
+                    "en",
+                    "es"
+                ]
+            }
+        },
+        {
+            "@type": "WebSite",
+            "@id": "urn:tgroupsolutions:website",
+            "url": "https://tgroupsolutions.com/",
+            "name": "TGROUP SOLUTIONS | Ecossistema Tecnológico",
+            "publisher": {
+                "@id": "urn:tgroupsolutions:organization"
+            },
+            "inLanguage": "pt-BR"
+        }
+    ]
+}
+    </script>
 
     <style>
         :root { 
@@ -307,6 +348,15 @@
             .whatsapp-float { bottom: 20px; right: 20px; width: 55px; height: 55px; font-size: 30px; }
             .indique-float { bottom: 20px; left: 20px; padding: 12px 20px; font-size: 0.9rem; }
         }
+    
+
+        .nav-item a { color: inherit; text-decoration: none; display: block; }
+        .lp-section { display: block !important; }
+        .lp-extra { margin: 20px 60px 60px 60px; }
+        .hero-text h1 span.pt, .hero-text h1 span.en, .hero-text h1 span.es { color: var(--cor-texto); }
+        .ecossistema-card { text-decoration: none; display: block; }
+        .ecossistema-card .card-cta { color: var(--cor-primaria); font-weight: 700; font-family: 'Montserrat', sans-serif; font-size: 0.95rem; text-transform: uppercase; }
+        @media (max-width: 1100px) { .lp-extra { margin: 0 0 20px 0; } }
     </style>
 </head>
 <body class="lang-pt">
@@ -319,24 +369,22 @@
                 <span class="en">LANGUAGE:</span>
                 <span class="es">IDIOMA:</span>
             </span>
-            <span id="btn-pt" class="lang-btn active" onclick="changeLang('pt')">PT</span> <span class="lang-sep">|</span> 
-            <span id="btn-en" class="lang-btn" onclick="changeLang('en')">EN</span> <span class="lang-sep">|</span> 
+            <span id="btn-pt" class="lang-btn active" onclick="changeLang('pt')">PT</span> <span class="lang-sep">|</span>
+            <span id="btn-en" class="lang-btn" onclick="changeLang('en')">EN</span> <span class="lang-sep">|</span>
             <span id="btn-es" class="lang-btn" onclick="changeLang('es')">ES</span>
         </div>
 
         <div class="sidebar-logo-container">
             <img src="TGROUP.png" alt="Logo TGROUP SOLUTIONS">
         </div>
-        
+
         <ul class="nav-list" id="sidebar-menu">
-            <li class="nav-item nav-master-link active" id="nav-home" onclick="carregarConteudo('home')">
-                <span class="pt">ECOSSISTEMA T</span><span class="en">T ECOSYSTEM</span><span class="es">ECOSISTEMA T</span>
-            </li>
-            <li class="nav-item" id="nav-payt" onclick="carregarConteudo('payt')">PAYMEN.T</li>
-            <li class="nav-item" id="nav-imobt" onclick="carregarConteudo('imobt')">IMOB T</li>
-            <li class="nav-item" id="nav-construt" onclick="carregarConteudo('construt')">CONSTRU T</li>
-            <li class="nav-item" id="nav-homeclubt" onclick="carregarConteudo('homeclubt')">HOME CLUB T</li>
-            <li class="nav-item" id="nav-brandt" onclick="carregarConteudo('brandt')">BRANDING T</li>
+            <li class="nav-item nav-master-link active"><a href="index.html"><span class="pt">ECOSSISTEMA T</span><span class="en">T ECOSYSTEM</span><span class="es">ECOSISTEMA T</span></a></li>
+            <li class="nav-item"><a href="payment.html">PAYMEN.T</a></li>
+            <li class="nav-item"><a href="imob-t.html">IMOB T</a></li>
+            <li class="nav-item"><a href="constru-t.html">CONSTRU T</a></li>
+            <li class="nav-item"><a href="home-club-t.html">HOME CLUB T</a></li>
+            <li class="nav-item"><a href="branding-t.html">BRANDING T</a></li>
             <li class="nav-item" onclick="abrirModal('modal-cadastro')">
                 <span class="pt">QUERO ACESSO</span><span class="en">GET ACCESS</span><span class="es">QUIERO ACCESO</span>
             </li>
@@ -344,373 +392,41 @@
     </aside>
 
     <main class="main-content">
-        <section class="hero-section" id="hero-display"></section>
-
-        <section class="lp-section lp-imobt" id="lp-imobt-section">
-            <h2>
-                <span class="pt">O Risco Silencioso Que Pode Custar <span>Milhões</span> à Sua Operação</span>
-                <span class="en">The Silent Risk That Can Cost Your Operation <span>Millions</span></span>
-                <span class="es">El Riesgo Silencioso Que Puede Costar <span>Millones</span> a Su Operación</span>
-            </h2>
-            <p class="alerta">
-                <span class="pt"><strong>Aversão ao Risco Patrimonial:</strong> Um Alvará de Funcionamento vencido ou a falta de um AVCB atualizado não gera apenas "dor de cabeça burocrática". Gera multas diárias e embargo imediato das suas instalações.</span>
-                <span class="en"><strong>Asset Risk Aversion:</strong> An expired Operating License or lack of updated AVCB doesn't just create a "bureaucratic headache." It generates daily fines and immediate embargo of your facilities.</span>
-                <span class="es"><strong>Aversión al Riesgo Patrimonial:</strong> Una Licencia de Funcionamiento vencida o la falta de un AVCB actualizado no solo genera un "dolor de cabeza burocrático". Genera multas diarias y embargo inmediato de sus instalaciones.</span>
-            </p>
-
-            <div class="imobt-auditoria-box">
-                <h3>
-                    <span class="pt">Análise de Viabilidade Técnica e Liberações</span>
-                    <span class="en">Technical Feasibility Analysis and Permits</span>
-                    <span class="es">Análisis de Viabilidad Técnica y Permisos</span>
-                </h3>
-                <p class="pt" style="margin-bottom: 15px;">Cuidamos de toda a fase de <strong>análise de viabilidade técnica de locais</strong> para implantação da infraestrutura pretendida. Nossa equipe analisa zoneamento, restrições e potencial construtivo, além de gerenciar com excelência todo o escopo de emissões, certidões e regularizações necessárias:</p>
-                <p class="en" style="margin-bottom: 15px;">We handle the entire phase of <strong>technical feasibility analysis of sites</strong> for the intended infrastructure implementation. Our team analyzes zoning, restrictions, and building potential, in addition to managing the entire scope of emissions, certificates, and necessary regularizations with excellence:</p>
-                <p class="es" style="margin-bottom: 15px;">Nos encargamos de toda la fase de <strong>análisis de viabilidad técnica de lugares</strong> para la implantación de la infraestructura pretendida. Nuestro equipo analiza zonificación, restricciones y potencial constructivo, además de gestionar con excelencia todo el alcance de emisiones, certificados y regularizaciones necesarias:</p>
-
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará de Regularização de Imóveis</span><span class="en">Real Estate Regularization Permit</span><span class="es">Licencia de Regularización de Inmuebles</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Auto de Licença de Funcionamento</span><span class="en">Operating License Certificate</span><span class="es">Certificado de Licencia de Funcionamiento</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará de Autorização</span><span class="en">Authorization Permit</span><span class="es">Licencia de Autorización</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">AVCB e revalidação junto ao Corpo de Bombeiros SP</span><span class="en">AVCB and revalidation with SP Fire Department</span><span class="es">AVCB y revalidación ante Bomberos de SP</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certificado de Acessibilidade</span><span class="en">Accessibility Certificate</span><span class="es">Certificado de Accesibilidad</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará de Aprovação de Movimentação de Terra</span><span class="en">Earthwork Approval Permit</span><span class="es">Licencia de Aprobación de Movimiento de Tierras</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará para Instalação de Estande de Vendas</span><span class="en">Sales Stand Installation Permit</span><span class="es">Licencia para Instalación de Stand de Ventas</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Revalidação do Alvará de Funcionamento</span><span class="en">Revalidation of Operating License</span><span class="es">Revalidación de Licencia de Funcionamiento</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Isenção de Taxas</span><span class="en">Fee Exemption</span><span class="es">Exención de Tasas</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Imunidade de IPTU</span><span class="en">Property Tax Immunity</span><span class="es">Inmunidad de IPTU</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Desmembramento e Remembramento de Terrenos</span><span class="en">Land Subdivision and Unification</span><span class="es">Desmembramiento y Agrupación de Terrenos</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará de Aprovação de Edificação Nova (HIS/HMP)</span><span class="en">New Building Approval Permit (HIS/HMP)</span><span class="es">Licencia de Aprobación de Edificación Nueva (HIS/HMP)</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Alvará de Aprovação e Execução de Edificação Nova (exceto HIS/HMP)</span><span class="en">New Building Approval & Execution Permit (except HIS/HMP)</span><span class="es">Licencia de Aprobación y Ejecución de Edificación Nueva (excepto HIS/HMP)</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">FICAM</span><span class="en">FICAM</span><span class="es">FICAM</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certificado de Segurança</span><span class="en">Security Certificate</span><span class="es">Certificado de Seguridad</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Consulta de Zoneamento</span><span class="en">Zoning Consultation</span><span class="es">Consulta de Zonificación</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certidão de Uso e Ocupação do Solo</span><span class="en">Land Use and Occupation Certificate</span><span class="es">Certificado de Uso y Ocupación del Suelo</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certidão de Tempo de Edificação (Histórico da Edificação)</span><span class="en">Building Time Certificate (Building History)</span><span class="es">Certificado de Tiempo de Edificación (Historial)</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certificado de Conclusão</span><span class="en">Completion Certificate</span><span class="es">Certificado de Finalización</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Certificado de Diretrizes Urbanísticas</span><span class="en">Urban Guidelines Certificate</span><span class="es">Certificado de Directrices Urbanísticas</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Apostilamento de Documentação</span><span class="en">Documentation Apostille</span><span class="es">Apostilla de Documentación</span></span></div>
-                    <div style="font-size: 0.95rem; color: #bbb; display: flex; align-items: flex-start; gap: 10px; line-height: 1.4;"><i class="fas fa-check-circle" style="color: var(--cor-primaria); margin-top: 3px; font-size: 0.9rem;"></i><span><span class="pt">Cadastro no Sistema Especial de Segurança</span><span class="en">Special Security System Registration</span><span class="es">Registro en el Sistema Especial de Seguridad</span></span></div>
-                </div>
+        <section class="hero-section" id="hero-display">
+            <div class="hero-text">
+                <h1><span class="pt">Inovação e <span>Gestão Integrada</span></span><span class="en">Innovation and <span>Integrated Management</span></span><span class="es">Innovación y <span>Gestión Integrada</span></span></h1>
+                <p><span class="pt">A <span class='marca-destaque'>TGROUP SOLUTIONS</span> representa uma matriz inovadora que integra startups em diversos setores.<br><br>Nossa expertise foca em crescimento sustentável e gestão de ponta.<br><br><a href='#ecossistema' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Acesse nossas soluções</a></span><span class="en">A <span class='marca-destaque'>TGROUP SOLUTIONS</span> represents an innovative matrix that integrates startups across various sectors.<br><br>Our expertise focuses on sustainable growth and cutting-edge management.<br><br><a href='#ecossistema' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Access our solutions</a></span><span class="es">A <span class='marca-destaque'>TGROUP SOLUTIONS</span> representa una matriz innovadora que integra startups en diversos sectores.<br><br>Nuestra experiencia se centra en el crecimiento sostenible y la gestión de vanguardia.<br><br><a href='#ecossistema' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Acceda a nuestras soluciones</a></span></p>
             </div>
+            
+        </section>
 
-            <div class="imobt-auditoria-box">
-                <h3>
-                    <span class="pt">Aprovação Técnica e Jurídica de Eventos</span>
-                    <span class="en">Technical and Legal Approval for Events</span>
-                    <span class="es">Aprobación Técnica y Legal de Eventos</span>
-                </h3>
-                <p class="pt">Cuidamos da aprovação técnica de eventos de múltiplos portes e tipos. Estruturamos a melhor estratégia jurídica para preservar a segurança dos participantes e blindar a credibilidade dos organizadores e das empresas patrocinadoras.</p>
-                <p class="en">We handle technical approvals for events of all sizes. We structure the best legal strategy to preserve participant safety and shield the credibility of organizers and sponsoring companies.</p>
-                <p class="es">Nos encargamos de la aprobación técnica de eventos de todos los tamaños. Estructuramos la mejor estrategia legal para preservar la seguridad de los participantes y blindar la credibilidad de los organizadores y patrocinadores.</p>
-            </div>
-
-            <div class="imobt-auditoria-box">
-                <h3>
-                    <span class="pt">O Sangramento Burocrático Invisível</span>
-                    <span class="en">The Invisible Bureaucratic Bleeding</span>
-                    <span class="es">El Sangrado Burocrático Invisible</span>
-                </h3>
-                <p class="pt">Em grandes construtoras e operações logísticas, o prejuízo silencioso mora na letargia interna. <strong>A IMOB T elimina a negligência interna.</strong> Realizamos uma auditoria minuciosa e assumimos todos os seus processos. Estancamos o ralo financeiro e destravamos receita imediata.</p>
-                <p class="en">In large construction companies and logistics operations, silent loss lies in internal lethargy. <strong>IMOB T eliminates internal negligence.</strong> We conduct a thorough audit and take over all your processes. We stop the financial drain and unlock immediate revenue.</p>
-                <p class="es">En grandes constructoras y operaciones logísticas, la pérdida silenciosa reside en el letargo interno. <strong>IMOB T elimina la negligencia interna.</strong> Realizamos una auditoría minuciosa y asumimos todos sus procesos. Detenemos la fuga financiera y desbloqueamos ingresos inmediatos.</p>
-            </div>
-
-            <div class="imobt-auditoria-box">
-                <h3>
-                    <span class="pt">Implantação Legal e Suporte Comercial</span>
-                    <span class="en">Legal Implementation and Commercial Support</span>
-                    <span class="es">Implantación Legal y Soporte Comercial</span>
-                </h3>
-                <p class="pt">As incorporadoras podem contar com a IMOB T tanto na fase de <strong>implantação legal do projeto</strong> quanto na comercialização. Atuamos de forma sinérgica, fornecendo suporte técnico comercial ao time de vendas e gestão de unidades.</p>
-                <p class="en">Developers can rely on IMOB T both in the <strong>legal project implementation phase</strong> and in commercialization. We act synergistically, providing technical commercial support to the sales team and unit management.</p>
-                <p class="es">Las desarrolladoras pueden contar con IMOB T tanto en la fase de <strong>implantación legal del proyecto</strong> como en la comercialización. Actuamos de forma sinérgica, brindando soporte técnico comercial al equipo de ventas y gestión de unidades.</p>
-            </div>
-
+        <section class="lp-extra" id="ecossistema">
             <div class="servicos-grid">
-                <div class="floating-card servico-card-imobt"><i class="fas fa-hard-hat"></i>
-                    <h4 class="pt">Aprovação e Regularização</h4><h4 class="en">Approval & Regularization</h4><h4 class="es">Aprobación y Regularización</h4>
-                    <p class="pt">Documentação técnica completa, desde o projeto inicial até o <strong>Habite-se</strong>. Garantimos conformidade 100%.</p>
-                    <p class="en">Complete technical documentation, from initial project to <strong>Habite-se</strong>. We guarantee 100% compliance.</p>
-                    <p class="es">Documentación técnica completa, desde el proyecto inicial hasta el <strong>Habite-se</strong>. Garantizamos el 100% de cumplimiento.</p>
-                </div>
-                <div class="floating-card servico-card-imobt"><i class="fas fa-search-dollar"></i>
-                    <h4 class="pt">Auditoria de Processos</h4><h4 class="en">Process Auditing</h4><h4 class="es">Auditoría de Procesos</h4>
-                    <p class="pt">Mapeamento e gestão ativa de exigências. Evitamos o pagamento de taxas em duplicidade aos órgãos públicos.</p>
-                    <p class="en">Mapping and active management of requirements. We avoid paying duplicate fees to public agencies.</p>
-                    <p class="es">Mapeo y gestión activa de requisitos. Evitamos el pago de tasas duplicadas a los organismos públicos.</p>
-                </div>
-                <div class="floating-card servico-card-imobt"><i class="fas fa-fire-extinguisher"></i>
-                    <h4 class="pt">Conformidade e Segurança</h4><h4 class="en">Compliance & Security</h4><h4 class="es">Cumplimiento y Seguridad</h4>
-                    <p class="pt">Emissão e renovação de <strong>AVCB</strong> e <strong>CLCB</strong>. Blindamos o seu ativo para assegurar cobertura de seguros.</p>
-                    <p class="en">Issuance and renewal of <strong>AVCB</strong> and <strong>CLCB</strong>. We shield your asset to ensure insurance coverage.</p>
-                    <p class="es">Emisión y renovación de <strong>AVCB</strong> y <strong>CLCB</strong>. Blindamos su activo para asegurar la cobertura de seguros.</p>
-                </div>
-            </div>
-            <div style="text-align: center; margin-top: 20px;">
-                <a href="https://wa.me/5511947879779?text=Olá! Preciso de uma auditoria de engenharia legal da IMOB T para estancar a perda financeira." target="_blank" class="btn-urgente">
-                    <i class="fab fa-whatsapp" style="margin-right: 10px;"></i> 
-                    <span class="pt">SOLICITAR AUDITORIA E BLINDAR OPERAÇÃO</span>
-                    <span class="en">REQUEST AUDIT AND SHIELD OPERATION</span>
-                    <span class="es">SOLICITAR AUDITORÍA Y BLINDAR OPERACIÓN</span>
+                <a href="payment.html" class="floating-card servico-card-brandt ecossistema-card"><i class="fas fa-microchip"></i>
+                    <h4>PAYMEN.T</h4>
+                    <p><span class="pt">Gateway de pagamentos com roteamento por IA, antifraude cirúrgico e liquidez D+1/D+0.</span><span class="en">Payment gateway with AI routing, surgical anti-fraud and D+1/D+0 liquidity.</span><span class="es">Pasarela de pagos con enrutamiento IA, antifraude quirúrgico y liquidez D+1/D+0.</span></p>
+                    <span class="card-cta"><span class="pt">Conhecer</span><span class="en">Learn more</span><span class="es">Conocer</span> &rarr;</span>
                 </a>
-            </div>
-        </section>
-
-        <section class="lp-section lp-homeclubt" id="lp-homeclubt-section">
-            <div class="middle-hero">
-                <div class="middle-hero-text">
-                    <h2>
-                        <span class="pt">A EVOLUÇÃO DO <br><span>WELLNESS CORPORATIVO</span></span>
-                        <span class="en">THE EVOLUTION OF <br><span>CORPORATE WELLNESS</span></span>
-                        <span class="es">LA EVOLUCIÓN DEL <br><span>BIENESTAR CORPORATIVO</span></span>
-                    </h2>
-                    <p class="pt">A <strong>HOME CLUB T</strong> redefine o conceito de benefícios corporativos através de um clube de assinaturas de conveniência residencial.</p>
-                    <p class="en"><strong>HOME CLUB T</strong> redefines the concept of corporate benefits through a residential convenience subscription club.</p>
-                    <p class="es"><strong>HOME CLUB T</strong> redefine el concepto de beneficios corporativos a través de un club de suscripción de conveniencia residencial.</p>
-                </div>
-                <div class="middle-hero-image"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=1200&auto=format&fit=crop" alt="Wellness"></div>
-            </div>
-            <div class="homeclubt-cards-box">
-                <h3>
-                    <span class="pt">O Fim do Turnover: Transforme a Casa do Seu Colaborador no <span>Maior Benefício</span></span>
-                    <span class="en">The End of Turnover: Turn Your Employee's Home into the <span>Greatest Benefit</span></span>
-                    <span class="es">El Fin del Turnover: Convierta el Hogar de su Colaborador en el <span>Mayor Beneficio</span></span>
-                </h3>
-                <p class="wellness-text">
-                    <span class="pt">A <strong>HOME CLUB T</strong> ancora o bem-estar do seu colaborador onde a vida dele realmente acontece: dentro de casa.</span>
-                    <span class="en"><strong>HOME CLUB T</strong> anchors your employee's well-being where their life really happens: at home.</span>
-                    <span class="es"><strong>HOME CLUB T</strong> ancla el bienestar de su colaborador donde realmente sucede su vida: en casa.</span>
-                </p>
-                <div class="homeclubt-exclusividade-box">
-                    <h3>
-                        <span class="pt">O Único Modelo de Operação Inédito e Registrado do Mercado</span>
-                        <span class="en">The Only Unprecedented and Registered Market Operating Model</span>
-                        <span class="es">El Único Modelo de Operación Inédito y Registrado del Mercado</span>
-                    </h3>
-                    <p class="pt">Modelo 100% inédito e possui registro legal ativo. Isso significa segurança absoluta para o seu RH.</p>
-                    <p class="en">100% unprecedented model with active legal registration. This means absolute security for your HR.</p>
-                    <p class="es">Modelo 100% inédito y cuenta con registro legal activo. Esto significa seguridad absoluta para su RRHH.</p>
-                </div>
-
-                <div class="homeclubt-exclusividade-box" style="background-color: #0a0a0a;">
-                    <h3>
-                        <span class="pt">Compliance com a NR1 e Benefícios Tributários</span>
-                        <span class="en">NR1 Compliance and Tax Benefits</span>
-                        <span class="es">Cumplimiento NR1 y Beneficios Fiscales</span>
-                    </h3>
-                    <p class="pt">A legislação brasileira (NR1) agora exige que toda empresa invista em ações reais para a saúde mental de seus colaboradores. Cumpra essa norma de forma ágil através do nosso clube e beneficie sua empresa com a melhor estratégia tributária, otimizando seu caixa.</p>
-                    <p class="en">Brazilian legislation (NR1) now requires companies to invest in employee mental health. Comply with this standard through our club and benefit your company with the best tax strategy, optimizing your cash flow.</p>
-                    <p class="es">La legislación brasileña (NR1) ahora exige invertir en la salud mental de los empleados. Cumpla esta norma a través de nuestro club y beneficie a su empresa con la mejor estrategia fiscal, optimizando su flujo de caja.</p>
-                </div>
-
-                <div class="servicos-grid">
-                    <div class="floating-card homeclubt-card"><i class="fas fa-spa"></i>
-                        <h4 class="pt">Wellness Integrado</h4><h4 class="en">Integrated Wellness</h4><h4 class="es">Bienestar Integrado</h4>
-                        <p class="pt">Manutenção e comodidade direta na residência.</p>
-                        <p class="en">Direct home maintenance and convenience.</p>
-                        <p class="es">Mantenimiento y comodidad directa en la residencia.</p>
-                    </div>
-                    <div class="floating-card homeclubt-card"><i class="fas fa-hand-holding-heart"></i>
-                        <h4 class="pt">Lealdade e Retenção</h4><h4 class="en">Loyalty & Retention</h4><h4 class="es">Lealtad y Retención</h4>
-                        <p class="pt">Crie uma barreira de saída emocional abraçando a família.</p>
-                        <p class="en">Create an emotional exit barrier by embracing the family.</p>
-                        <p class="es">Cree una barrera de salida emocional abrazando a la familia.</p>
-                    </div>
-                    <div class="floating-card homeclubt-card"><i class="fas fa-chart-line"></i>
-                        <h4 class="pt">Zero Atrito</h4><h4 class="en">Zero Friction</h4><h4 class="es">Cero Fricción</h4>
-                        <p class="pt">Gestão automatizada e implementação sem burocracia.</p>
-                        <p class="en">Automated management and bureaucracy-free implementation.</p>
-                        <p class="es">Gestión automatizada e implementación sin burocracia.</p>
-                    </div>
-                </div>
-                <div style="text-align: center; margin-top: 20px;">
-                    <a href="http://homeclubt.com" target="_blank" class="btn-wellness">
-                        <i class="fas fa-external-link-alt" style="margin-right: 10px;"></i> 
-                        <span class="pt">ACESSAR PORTAL HOME CLUB T</span>
-                        <span class="en">ACCESS HOME CLUB T PORTAL</span>
-                        <span class="es">ACCEDER AL PORTAL HOME CLUB T</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="lp-section lp-construt" id="lp-construt-section">
-            <div class="construt-header">
-                <div class="construt-header-text">
-                    <h2>
-                        <span class="pt">O Fim do Atraso e da <span>Oscilação de Preços</span> na Sua Obra.</span>
-                        <span class="en">The End of Delays and <span>Price Oscillation</span> in Your Construction.</span>
-                        <span class="es">El Fin de los Retrasos y la <span>Oscilación de Precios</span> en su Obra.</span>
-                    </h2>
-                    <p class="construt-alerta">
-                        <span class="pt">A <strong>CONSTRU T</strong> transforma a engenharia de suprimentos em um modelo <strong>SaaS (Assinatura Anual)</strong>.</span>
-                        <span class="en"><strong>CONSTRU T</strong> transforms supply engineering into a <strong>SaaS (Annual Subscription)</strong> model.</span>
-                        <span class="es"><strong>CONSTRU T</strong> transforma la ingeniería de suministros en un modelo <strong>SaaS (Suscripción Anual)</strong>.</span>
-                    </p>
-                </div>
-            </div>
-            <div class="construt-body">
-                <div class="servicos-grid">
-                    <div class="floating-card servico-card-construt"><i class="fas fa-boxes"></i>
-                        <h4 class="pt">SaaS de Insumos</h4><h4 class="en">SaaS Supplies</h4><h4 class="es">SaaS de Insumos</h4>
-                        <p class="pt">O controle de prazos na sua mão, através da compra programada. Garantia de melhores custos e prazos garantidos de entrega dos insumos, o que garante o sucesso do prazo de entrega da obra.</p>
-                        <p class="en">Deadline control in your hands through scheduled purchasing. Guaranteed better costs and delivery times for supplies, ensuring the success of your project's delivery schedule.</p>
-                        <p class="es">El control de plazos en sus manos a través de la compra programada. Garantía de mejores costos y plazos de entrega de insumos, asegurando el éxito del cronograma de su obra.</p>
-                    </div>
-                    <div class="floating-card servico-card-construt"><i class="fas fa-tools"></i>
-                        <h4 class="pt">Acesso e Exclusividade</h4><h4 class="en">Access & Exclusivity</h4><h4 class="es">Acceso y Exclusividad</h4>
-                        <p class="pt">Acesso direto aos melhores fabricantes nacionais e chineses, eliminando atravessadores e comprando como um dos membros do distribuidor, além de contar com produtos exclusivos de marca própria e o acesso antecipado aos lançamentos no segmento.</p>
-                        <p class="en">Direct access to the best national and Chinese manufacturers, eliminating middlemen and buying as a distributor member, plus exclusive private label products and early access to new releases in the segment.</p>
-                        <p class="es">Acceso directo a los mejores fabricantes nacionales y chinos, eliminando intermediarios y comprando como miembro distribuidor, además de productos exclusivos de marca propia y acceso anticipado a lanzamientos del segmento.</p>
-                    </div>
-                    <div class="floating-card servico-card-construt"><i class="fas fa-truck-loading"></i>
-                        <h4 class="pt">Logística</h4><h4 class="en">Logistics</h4><h4 class="es">Logística</h4>
-                        <p class="pt">Logística integrada desde o embarque no fabricante até a entrega na obra na data programada. O controle de uma das etapas mais importantes do processo da construção civil.</p>
-                        <p class="en">Integrated logistics from manufacturer shipment to delivery at the construction site on the scheduled date. Control over one of the most important stages of the civil construction process.</p>
-                        <p class="es">Logística integrada desde el embarque en el fabricante hasta la entrega en la obra en la fecha programada. Control de una de las etapas más importantes del proceso de construcción civil.</p>
-                    </div>
-                </div>
-                <div class="construt-ecosystem">
-                    <h3>
-                        <span class="pt">O Poder do Ecossistema TGROUP</span>
-                        <span class="en">The Power of the TGROUP Ecosystem</span>
-                        <span class="es">El Poder del Ecosistema TGROUP</span>
-                    </h3>
-                    <p class="pt">Nossos clientes recebem condições exclusivas e acesso VIP a todo o ecossistema T.</p>
-                    <p class="en">Our clients receive exclusive conditions and VIP access to the entire T ecosystem.</p>
-                    <p class="es">Nuestros clientes reciben condiciones exclusivas y acceso VIP a todo el ecosistema T.</p>
-                </div>
-            </div>
-        </section>
-        
-        <section class="lp-section lp-brandt" id="lp-brandt-section">
-            <div class="brandt-header">
-                <h2>
-                    <span class="pt">Você Foca no Palco.<br>Nós Focamos no <span>Império.</span></span>
-                    <span class="en">You Focus on the Stage.<br>We Focus on the <span>Empire.</span></span>
-                    <span class="es">Usted se Enfoca en el Escenario.<br>Nosotros en el <span>Imperio.</span></span>
-                </h2>
-                
-                <p class="brandt-alerta" style="margin-bottom: 20px;">
-                    <span class="pt">A <strong>BRANDING T</strong> estrutura autoridades e negócios, sendo a intermediadora perfeita entre os palestrantes e criadores de conteúdo e as marcas. Uma integração que facilita ambos os lados e reduz custos drasticamente às marcas, o que resulta na possibilidade de investir em melhores pagamentos aos palestrantes e criadores de conteúdo, e ainda assim termos uma operação extremamente lucrativa.</span>
-                    <span class="en"><strong>BRANDING T</strong> structures authorities and businesses, acting as the perfect intermediary between speakers, content creators, and brands. An integration that facilitates both sides and drastically reduces costs for brands, allowing investment in better payouts for speakers and creators, while maintaining a highly profitable operation.</span>
-                    <span class="es"><strong>BRANDING T</strong> estructura autoridades y negocios, siendo la intermediaria perfecta entre conferencistas, creadores de contenido y marcas. Una integración que facilita a ambas partes y reduce drásticamente los costos para las marcas, permitiendo invertir en mejores pagos para los conferencistas y creadores, manteniendo una operación altamente rentable.</span>
-                </p>
-
-                <p class="brandt-alerta" style="margin-bottom: 20px;">
-                    <span class="pt">A única no mercado com sistema educacional focado na formação de palestrantes e criadores de conteúdos para mercados específicos, com a mesma metodologia também à disposição das empresas detentoras das marcas, onde temos a formação educacional que resulta no posicionamento de mercado de forma estratégica para a consolidação da marca e aceleração de vendas.</span>
-                    <span class="en">The only one in the market with an educational system focused on training speakers and content creators for specific markets, with the same methodology available to brand-owning companies. This results in strategic market positioning for brand consolidation and sales acceleration.</span>
-                    <span class="es">La única en el mercado con un sistema educativo enfocado en la formación de conferencistas y creadores de contenido para mercados específicos. Esta misma metodología está disponible para las empresas dueñas de marcas, resultando en un posicionamiento estratégico para la consolidación de la marca y aceleración de ventas.</span>
-                </p>
-
-                <p class="brandt-alerta">
-                    <span class="pt">Contando com time de mais de 15 anos em consultoria jurídico-financeira, a BRANDING T traz toda a expertise consolidada em operações que somam dezenas de bilhões de reais ao longo desse período, agora à disposição de negócios de todos os portes.</span>
-                    <span class="en">With a team of over 15 years in legal and financial consulting, BRANDING T brings consolidated expertise in operations totaling tens of billions of reais over this period, now available to businesses of all sizes.</span>
-                    <span class="es">Con un equipo de más de 15 años en consultoría jurídico-financiera, BRANDING T aporta experiencia consolidada en operaciones que suman decenas de miles de millones de reales a lo largo de este período, ahora a disposición de negocios de todos los tamaños.</span>
-                </p>
-                
-                <div class="servicos-grid" style="margin-top: 60px;">
-                    <div class="floating-card servico-card-brandt"><i class="fas fa-graduation-cap"></i>
-                        <h4 class="pt">Academy T</h4><h4 class="en">Academy T</h4><h4 class="es">Academy T</h4>
-                        <p class="pt">Lapidamos talentos e mentores criando autoridades inquestionáveis.</p>
-                        <p class="en">We polish talent and mentors, creating unquestionable authorities.</p>
-                        <p class="es">Pulimos talentos y mentores creando autoridades incuestionables.</p>
-                    </div>
-                    
-                    <div class="floating-card servico-card-brandt" style="border-left: 4px solid var(--cor-primaria);"><i class="fas fa-glass-cheers"></i>
-                        <h4 class="pt">Eventos e Lançamentos</h4><h4 class="en">Events and Launches</h4><h4 class="es">Eventos y Lanzamientos</h4>
-                        <p class="pt">Realizamos a organização completa de eventos corporativos e de lançamento de produtos. Entregamos uma experiência do usuário premium, combinando infraestrutura atraente e networking estratégico para maximizar seus resultados e acelerar a marca.</p>
-                        <p class="en">We carry out the complete organization of corporate events and product launches, delivering a premium user experience and attractive infrastructure to maximize results.</p>
-                        <p class="es">Realizamos la organización completa de eventos corporativos y lanzamientos de productos, brindando una experiencia premium e infraestructura atractiva para maximizar resultados.</p>
-                    </div>
-
-                    <div class="floating-card servico-card-brandt"><i class="fas fa-balance-scale-right"></i>
-                        <h4 class="pt">Engenharia Fiscal</h4><h4 class="en">Tax Engineering</h4><h4 class="es">Ingeniería Fiscal</h4>
-                        <p class="pt">Suporte na abertura com inteligência tributária e blindagem patrimonial.</p>
-                        <p class="en">Support in business formation with tax intelligence and asset shielding.</p>
-                        <p class="es">Soporte en la apertura con inteligencia tributaria y blindaje patrimonial.</p>
-                    </div>
-                    <div class="floating-card servico-card-brandt"><i class="fas fa-bullseye"></i>
-                        <h4 class="pt">Posicionamento</h4><h4 class="en">Positioning</h4><h4 class="es">Posicionamiento</h4>
-                        <p class="pt">Cuidamos da jornada para que marcas escalem produtos físicos e infoprodutos.</p>
-                        <p class="en">We manage the journey for brands to scale physical and digital products.</p>
-                        <p class="es">Cuidamos el proceso para que las marcas escalen productos físicos e infoproductos.</p>
-                    </div>
-                    <div class="floating-card servico-card-brandt"><i class="fas fa-hand-holding-usd"></i>
-                        <h4 class="pt">Aporte Financeiro</h4><h4 class="en">Financial Support</h4><h4 class="es">Aporte Financiero</h4>
-                        <p class="pt">Preparamos profissionais e empresas para receber aportes de investimentos de diversos tipos e instituições.</p>
-                        <p class="en">We prepare professionals and companies to receive investments and financial injections from various types and institutions.</p>
-                        <p class="es">Preparamos profesionales y empresas para recibir aportes de inversiones de diversos tipos e instituciones.</p>
-                    </div>
-                </div>
-            </div>
-            <div style="text-align: center; margin-top: 30px;">
-                <a href="https://wa.me/5511947879779?text=Olá! Quero iniciar minha carreira ou estruturar minha empresa com a BRANDING T." target="_blank" class="btn-urgente">
-                    <i class="fab fa-whatsapp" style="margin-right: 10px;"></i> 
-                    <span class="pt">INICIAR MINHA CARREIRA E ESTRUTURAR MEU IMPÉRIO</span>
-                    <span class="en">START MY CAREER AND STRUCTURE MY EMPIRE</span>
-                    <span class="es">INICIAR MI CARRERA Y ESTRUCTURAR MI IMPERIO</span>
+                <a href="imob-t.html" class="floating-card servico-card-brandt ecossistema-card"><i class="fas fa-hard-hat"></i>
+                    <h4>IMOB T</h4>
+                    <p><span class="pt">Gestão e regularização de ativos imobiliários: alvarás, AVCB e auditoria para blindar sua operação.</span><span class="en">Real estate asset management and regularization: permits, AVCB and auditing to shield your operation.</span><span class="es">Gestión y regularización de activos inmobiliarios: licencias, AVCB y auditoría para blindar su operación.</span></p>
+                    <span class="card-cta"><span class="pt">Conhecer</span><span class="en">Learn more</span><span class="es">Conocer</span> &rarr;</span>
                 </a>
-            </div>
-        </section>
-
-        <section class="lp-section lp-payt" id="lp-payt-section">
-            <div class="payt-header">
-                <h2>
-                    <span class="pt">Pare de Deixar Milhões na Mesa com <span>Gateways Genéricos</span></span>
-                    <span class="en">Stop Leaving Millions on the Table with <span>Generic Gateways</span></span>
-                    <span class="es">Deje de Perder Millones con <span>Gateways Genéricos</span></span>
-                </h2>
-                <p class="pt">Descubra a engenharia financeira desenvolvida para quem não tem tempo para falsas recusas.</p>
-                <p class="en">Discover financial engineering developed for those who have no time for false declines.</p>
-                <p class="es">Descubra la ingeniería financiera desarrollada para quienes no tienen tiempo para falsos rechazos.</p>
-            </div>
-            <div class="payt-body">
-                <p class="payt-alerta">
-                    <span class="pt">Cada 1% de transações legítimas recusadas pelo antifraude mal calibrado significa milhares de reais perdidos.</span>
-                    <span class="en">Every 1% of legitimate transactions rejected by poorly calibrated anti-fraud means thousands lost.</span>
-                    <span class="es">Cada 1% de transacciones legítimas rechazadas por un antifraude mal calibrado significa miles perdidos.</span>
-                </p>
-                
-                <div class="floating-card servico-card-payt" style="margin-bottom: 30px; border: 1px solid var(--cor-primaria);">
-                    <i class="fas fa-laptop-code"></i>
-                    <h4 class="pt">Dashboard Centralizado e Saque Direto</h4>
-                    <h4 class="en">Centralized Dashboard and Direct Withdrawal</h4>
-                    <h4 class="es">Dashboard Centralizado y Retiro Directo</h4>
-                    <p class="pt">Na PAYMEN.T, a gestão do checkout fica toda concentrada em um dashboard de cliente inteligente. Os saques são feitos de forma automatizada diretamente na conta indicada, garantindo velocidade no fluxo de caixa e operando com taxas infinitamente menores que as do mercado padrão.</p>
-                    <p class="en">With PAYMEN.T, checkout management is centralized in a smart client dashboard. Withdrawals are automated directly to your indicated account, ensuring cash flow speed and operating with fees infinitely lower than the standard market.</p>
-                    <p class="es">Con PAYMEN.T, la gestión del checkout se centraliza en un dashboard inteligente. Los retiros se automatizan directamente en la cuenta indicada, asegurando velocidad en el flujo de caja y operando con tasas infinitamente menores que el mercado estándar.</p>
-                </div>
-
-                <div class="servicos-grid">
-                    <div class="floating-card servico-card-payt"><i class="fas fa-microchip"></i>
-                        <h4 class="pt">Roteamento IA</h4><h4 class="en">AI Routing</h4><h4 class="es">Enrutamiento IA</h4>
-                        <p class="pt">Nossa IA analisa e redireciona cada transação para a adquirente com maior chance de aprovação em milissegundos. Transforme vendas negadas por falha sistêmica em receita real no seu caixa.</p>
-                        <p class="en">Our AI analyzes and redirects each transaction to the acquirer with the highest chance of approval in milliseconds. Turn sales denied by systemic failure into real revenue.</p>
-                        <p class="es">Nuestra IA analiza y redirige cada transacción al adquirente con mayor probabilidad de aprobación en milisegundos. Convierta las ventas denegadas por fallas sistémicas en ingresos reales.</p>
-                    </div>
-                    <div class="floating-card servico-card-payt"><i class="fas fa-shield-alt"></i>
-                        <h4 class="pt">Antifraude Cirúrgico</h4><h4 class="en">Surgical Anti-fraud</h4><h4 class="es">Antifraude Quirúrgico</h4>
-                        <p class="pt">Um sistema burro bloqueia seus melhores clientes. Nosso antifraude utiliza biometria comportamental e cruzamento de dados para blindar seu negócio, garantindo zero atrito para o comprador legítimo.</p>
-                        <p class="en">A dumb system blocks your best customers. Our anti-fraud uses behavioral biometrics and high-level data crossing to shield your business, ensuring zero friction for legitimate buyers.</p>
-                        <p class="es">Un sistema torpe bloquea a sus mejores clientes. Nuestro antifraude utiliza biometría conductual y cruce de datos para blindar su negocio, garantizando cero fricción para el comprador legítimo.</p>
-                    </div>
-                    <div class="floating-card servico-card-payt"><i class="fas fa-bolt"></i>
-                        <h4 class="pt">Liquidez e Fluxo de Caixa</h4><h4 class="en">Liquidity & Cash Flow</h4><h4 class="es">Liquidez y Flujo de Caja</h4>
-                        <p class="pt">Chega de esperar 30 dias para ver a cor do seu dinheiro. Com nossos planos agressivos (D+1 ou D+0), você injeta capital imediato na operação para reinvestir em tráfego e escalar sem travas.</p>
-                        <p class="en">Stop waiting 30 days to see your money. With our aggressive plans (D+1 or D+0), you inject immediate capital into your operation to reinvest and scale without locks.</p>
-                        <p class="es">Deje de esperar 30 días para ver su dinero. Con nuestros agresivos planes (D+1 o D+0), inyecta capital inmediato en la operación para reinvertir y escalar sin trabas financieras.</p>
-                    </div>
-                </div>
-                <div style="text-align: center; margin-top: 40px;">
-                    <a href="https://wa.me/5511947879779?text=Olá! Quero conhecer a engenharia financeira da PAYMEN.T." target="_blank" class="btn-urgente">
-                        <i class="fab fa-whatsapp" style="margin-right: 10px;"></i>
-                        <span class="pt">DESTRAVAR MINHA OPERAÇÃO AGORA</span>
-                        <span class="en">UNLOCK MY OPERATION NOW</span>
-                        <span class="es">DESBLOQUEAR MI OPERACIÓN AHORA</span>
-                    </a>
-                </div>
+                <a href="constru-t.html" class="floating-card servico-card-brandt ecossistema-card"><i class="fas fa-boxes"></i>
+                    <h4>CONSTRU T</h4>
+                    <p><span class="pt">SaaS de insumos para construção civil: compra programada, fabricantes diretos e logística até a obra.</span><span class="en">Supply SaaS for civil construction: scheduled purchasing, direct manufacturers and logistics to the site.</span><span class="es">SaaS de insumos para construcción: compra programada, fabricantes directos y logística hasta la obra.</span></p>
+                    <span class="card-cta"><span class="pt">Conhecer</span><span class="en">Learn more</span><span class="es">Conocer</span> &rarr;</span>
+                </a>
+                <a href="home-club-t.html" class="floating-card servico-card-brandt ecossistema-card"><i class="fas fa-spa"></i>
+                    <h4>HOME CLUB T</h4>
+                    <p><span class="pt">Clube de assinatura residencial e wellness corporativo: manutenção, organização, decoração e NR-01.</span><span class="en">Residential subscription club and corporate wellness: maintenance, organization, decoration and NR-01.</span><span class="es">Club de suscripción residencial y bienestar corporativo: mantenimiento, organización, decoración y NR-01.</span></p>
+                    <span class="card-cta"><span class="pt">Conhecer</span><span class="en">Learn more</span><span class="es">Conocer</span> &rarr;</span>
+                </a>
+                <a href="branding-t.html" class="floating-card servico-card-brandt ecossistema-card"><i class="fas fa-bullseye"></i>
+                    <h4>BRANDING T</h4>
+                    <p><span class="pt">Posicionamento estratégico, automação de marketing, vendas no WhatsApp e eventos corporativos.</span><span class="en">Strategic positioning, marketing automation, WhatsApp sales and corporate events.</span><span class="es">Posicionamiento estratégico, automatización de marketing, ventas por WhatsApp y eventos corporativos.</span></p>
+                    <span class="card-cta"><span class="pt">Conhecer</span><span class="en">Learn more</span><span class="es">Conocer</span> &rarr;</span>
+                </a>
             </div>
         </section>
 
@@ -729,7 +445,7 @@
         </footer>
     </main>
 
-    <!-- BALÃO FLUTUANTE WHATSAPP -->
+<!-- BALÃO FLUTUANTE WHATSAPP -->
     <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20falar%20com%20a%20TGROUP%20SOLUTIONS." class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
 
     <!-- BALÃO FLUTUANTE INDIQUE E GANHE -->
@@ -777,13 +493,7 @@
         </div>
     </div>
 
-<!-- BALÃO FLUTUANTE INDIQUE E GANHE -->
-<div class="indique-float" onclick="abrirModal('modal-indique')">
-    <i class="fas fa-gift"></i>
-    <span class="pt">O seu networking vale fee</span>
-    <span class="en">Your networking is worth a fee</span>
-    <span class="es">Tu networking vale un fee</span>
-</div>
+
 
 <!-- MODAL INDIQUE E GANHE -->
 <div class="modal-overlay" id="modal-indique" onclick="fecharModal(event)">
@@ -861,113 +571,21 @@
     </div>
 
     <script>
-        const dadosEcossistema = {
-            pt: {
-                home: { titulo: "Inovação e <span>Gestão Integrada</span>", texto: "A <span class='marca-destaque'>TGROUP SOLUTIONS</span> representa uma matriz inovadora que integra startups em diversos setores.<br><br>Nossa expertise foca em crescimento sustentável e gestão de ponta.<br><br><a href='#sidebar-menu' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Acesse nossas soluções</a>", imagem: "" },
-                payt: { titulo: "Matriz Financeira e <span>Gateway de Pagamentos</span>", texto: "A <span class='marca-destaque'>PAYMEN.T</span> é a Fintech de Gestão Financeira do Ecossistema, oferecendo engenharia comercial para operações que precisam escalar.", imagem: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" },
-                imobt: { 
-                    titulo: "Inteligência e Gestão em <span>Ativos Imobiliários</span>", 
-                    texto: "A <span class='marca-destaque'>IMOB T</span> entrega gestão completa, da implantação à regularização de altíssima complexidade. Atuamos ativamente para estancar perdas financeiras.", 
-                    imagens: [
-                        "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop"
-                    ] 
-                },
-                construt: { titulo: "SaaS Distribuidor e <span>Marketplace</span>", texto: "A <span class='marca-destaque'>CONSTRU T</span> opera como e-commerce B2B2C focado no mercado da Construção Civil sob modelo de assinatura.", imagem: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200&auto=format&fit=crop" },
-                homeclubt: { titulo: "Clube de Benefícios e <span>Wellness Residencial</span>", texto: "A <span class='marca-destaque'>HOME CLUB T</span> é focada na evolução do bem-estar, garantindo motivação e produtividade aos colaboradores.", imagem: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop" },
-                brandt: { titulo: "A Maior Gestora de <span>Carreiras e Marcas</span>", texto: "Estruturação completa de carreiras de profissionais e marcas.", imagens: ["https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"] }
-            },
-            en: {
-                home: { titulo: "Innovation and <span>Integrated Management</span>", texto: "A <span class='marca-destaque'>TGROUP SOLUTIONS</span> represents an innovative matrix that integrates startups across various sectors.<br><br>Our expertise focuses on sustainable growth and cutting-edge management.<br><br><a href='#sidebar-menu' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Access our solutions</a>", imagem: "" },
-                payt: { titulo: "Financial Matrix and <span>Payment Gateway</span>", texto: "A <span class='marca-destaque'>PAYMEN.T</span> is the Ecosystem's Financial Management Fintech.", imagem: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" },
-                imobt: { 
-                    titulo: "Intelligence and Management in <span>Real Estate Assets</span>", 
-                    texto: "<span class='marca-destaque'>IMOB T</span> delivers complete management, from implementation to high-complexity regularization. We act actively to stop financial losses.", 
-                    imagens: [
-                        "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop"
-                    ] 
-                },
-                construt: { titulo: "Distributor SaaS and <span>Marketplace</span>", texto: "<span class='marca-destaque'>CONSTRU T</span> operates as a B2B2C e-commerce focused on the Civil Construction market under a subscription model.", imagem: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200&auto=format&fit=crop" },
-                homeclubt: { titulo: "Benefits Club and <span>Residential Wellness</span>", texto: "<span class='marca-destaque'>HOME CLUB T</span> is focused on the evolution of well-being, ensuring motivation and productivity for employees.", imagem: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop" },
-                brandt: { titulo: "The Largest <span>Career and Brand</span> Manager", texto: "Comprehensive structuring of professional and brand careers.", imagens: ["https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"] }
-            },
-            es: {
-                home: { titulo: "Innovación y <span>Gestión Integrada</span>", texto: "A <span class='marca-destaque'>TGROUP SOLUTIONS</span> representa una matriz innovadora que integra startups en diversos sectores.<br><br>Nuestra experiencia se centra en el crecimiento sostenible y la gestión de vanguardia.<br><br><a href='#sidebar-menu' style='color: var(--cor-primaria); font-size: 1.15rem; font-weight: 700; text-decoration: underline;'>Acceda a nuestras soluciones</a>", imagem: "" },
-                payt: { titulo: "Matriz Financiera y <span>Pasarela de Pagos</span>", texto: "<span class='marca-destaque'>PAYMEN.T</span> es la Fintech de Gestión Financiera del Ecosistema, ofreciendo ingeniería comercial para operaciones que necesitan escalar.", imagem: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" },
-                imobt: { 
-                    titulo: "Inteligencia y Gestión en <span>Activos Inmobiliarios</span>", 
-                    texto: "<span class='marca-destaque'>IMOB T</span> ofrece gestión completa, desde la implementación hasta la regularización de alta complejidad. Actuamos activamente para detener pérdidas financieras.", 
-                    imagens: [
-                        "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800&auto=format&fit=crop", 
-                        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop"
-                    ] 
-                },
-                construt: { titulo: "SaaS Distribuidor y <span>Marketplace</span>", texto: "<span class='marca-destaque'>CONSTRU T</span> opera como e-commerce B2B2C enfocado en el mercado de la Construcción Civil bajo un modelo de suscripción.", imagem: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200&auto=format&fit=crop" },
-                homeclubt: { titulo: "Club de Beneficios y <span>Wellness Residencial</span>", texto: "<span class='marca-destaque'>HOME CLUB T</span> se enfoca en la evolución del bienestar, garantizando motivación y productividad a los colaboradores.", imagem: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop" },
-                brandt: { titulo: "La Mayor Gestora de <span>Carreras y Marcas</span>", texto: "Estructuración completa de carreras profesionales y de marcas", imagens: ["https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop", "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"] }
-            }
-        };
-
-        let currentLang = 'pt';
-        let currentTab = 'home';
-
         function changeLang(lang) {
-            currentLang = lang;
             document.body.className = 'lang-' + lang;
             document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
-            document.getElementById('btn-' + lang).classList.add('active');
-            carregarConteudo(currentTab, false);
+            const btnAtivo = document.getElementById('btn-' + lang);
+            if (btnAtivo) btnAtivo.classList.add('active');
         }
 
-        function carregarConteudo(chave, pushState = true) {
-            currentTab = chave;
-            const section = document.getElementById('hero-display');
-            const lps = ['payt', 'imobt', 'construt', 'homeclubt', 'brandt'];
-            lps.forEach(lp => {
-                const lpSection = document.getElementById('lp-' + lp + '-section');
-                if(lpSection) lpSection.style.display = 'none';
-            });
-
-            const dados = dadosEcossistema[currentLang][chave] || dadosEcossistema['pt'][chave];
-            if(pushState) window.history.pushState(null, null, '#' + chave);
-            section.style.opacity = 0;
-
-            setTimeout(() => {
-                let conteudoImagem = '';
-                if (dados.imagens && dados.imagens.length === 4) {
-                    conteudoImagem = `<div class="imagem-grid-4">${dados.imagens.map(img => `<img src="${img}">`).join('')}</div>`;
-                } else if (dados.imagens && dados.imagens.length === 3) {
-                    conteudoImagem = `<div class="imagem-grid-3">${dados.imagens.map(img => `<img src="${img}">`).join('')}</div>`;
-                } else if (dados.imagem !== "") {
-                    conteudoImagem = `<div class="hero-image-container"><img src="${dados.imagem}"></div>`;
-                }
-
-                section.innerHTML = `<div class="hero-text"><h1>${dados.titulo}</h1><p>${dados.texto}</p></div>${conteudoImagem}`;
-                section.style.opacity = 1;
-                const lpEl = document.getElementById('lp-' + chave + '-section');
-                if (lpEl) lpEl.style.display = 'block';
-            }, 200);
-
-            document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
-            const menuAtivo = document.getElementById('nav-' + chave);
-            if(menuAtivo) menuAtivo.classList.add('active');
-        }
-
-        function abrirModal(id) { 
+function abrirModal(id) { 
             const el = document.getElementById(id);
             if (!el) return;
             el.style.display = 'flex'; 
             setTimeout(() => el.style.opacity = 1, 10); 
         }
 
-        function fecharModal(e) { 
+function fecharModal(e) { 
             const modal = e.target.closest('.modal-overlay');
             if (!modal) return;
             
@@ -978,7 +596,7 @@
             } 
         }
 
-        function fecharCadastro(e) {
+function fecharCadastro(e) {
             if (e) e.preventDefault();
             const modal = document.getElementById('modal-cadastro');
             if (!modal) return;
@@ -986,7 +604,7 @@
             setTimeout(() => modal.style.display = 'none', 300);
         }
 
-        async function registrarAcesso(e) {
+async function registrarAcesso(e) {
             e.preventDefault(); 
             
             const btnSubmit = document.getElementById('btnSubmitLead');
@@ -1055,10 +673,12 @@
             }
         }
 
-        window.onload = () => {
-            const hash = window.location.hash.replace('#', '');
-            carregarConteudo(hash && dadosEcossistema['pt'][hash] ? hash : 'home');
-        };
+        // Compatibilidade com URLs antigas com hash antigo: redireciona para as paginas reais
+        (function () {
+            var map = { payt: 'payment.html', payment: 'payment.html', imobt: 'imob-t.html', 'imob-t': 'imob-t.html', construt: 'constru-t.html', 'constru-t': 'constru-t.html', homeclubt: 'home-club-t.html', 'home-club-t': 'home-club-t.html', brandt: 'branding-t.html', 'branding-t': 'branding-t.html' };
+            var h = window.location.hash.replace('#', '');
+            if (map[h]) window.location.replace(map[h]);
+        })();
     </script>
 </body>
 </html>
