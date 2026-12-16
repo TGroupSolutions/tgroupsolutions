@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>TGROUP SOLUTIONS | Ecossistema Tecnológico</title>
     <meta name="description" content="TGroup Solutions — Ecossistema T: tecnologia para negócios e carreiras. Paymen.T, IMOB T, CONSTRU T, Home Club T e Branding T para acelerar o lucro da sua empresa.">
     <link rel="canonical" href="https://tgroupsolutions.com/">
@@ -455,7 +457,7 @@
     </main>
 
 <!-- BALÃO FLUTUANTE WHATSAPP -->
-    <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20falar%20com%20a%20TGROUP%20SOLUTIONS." class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20falar%20com%20a%20TGROUP%20SOLUTIONS." class="whatsapp-float" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
 
     <!-- BALÃO FLUTUANTE INDIQUE E GANHE -->
     <div class="indique-float" onclick="abrirModal('modal-indique')">
@@ -486,20 +488,21 @@
             <form class="form-cadastro" id="formLead" onsubmit="registrarAcesso(event)" novalidate>
                 <div class="lead-field">
                     <label class="lead-field-label" for="leadNome">Nome Completo</label>
-                    <input type="text" id="leadNome" name="nome" class="form-input" placeholder="Nome Completo / Full Name" autocomplete="name" required>
+                    <input type="text" id="leadNome" name="nome" class="form-input" placeholder="Nome Completo / Full Name" autocomplete="name" maxlength="120" required>
                 </div>
                 <div class="lead-field">
                     <label class="lead-field-label" for="leadEmail">E-mail Corporativo</label>
-                    <input type="email" id="leadEmail" name="email" class="form-input" placeholder="E-mail Corporativo / Corporate Email" autocomplete="email" inputmode="email" required>
+                    <input type="email" id="leadEmail" name="email" class="form-input" placeholder="E-mail Corporativo / Corporate Email" autocomplete="email" inputmode="email" maxlength="254" required>
                 </div>
                 <div class="lead-field">
                     <label class="lead-field-label" for="leadEmpresa">Empresa</label>
-                    <input type="text" id="leadEmpresa" name="empresa" class="form-input" placeholder="Empresa / Company" autocomplete="organization" required>
+                    <input type="text" id="leadEmpresa" name="empresa" class="form-input" placeholder="Empresa / Company" autocomplete="organization" maxlength="150" required>
                 </div>
                 <div class="lead-field">
                     <label class="lead-field-label" for="leadWhatsapp">WhatsApp</label>
-                    <input type="tel" id="leadWhatsapp" name="whatsapp" class="form-input" placeholder="WhatsApp" autocomplete="tel" inputmode="tel" required>
+                    <input type="tel" id="leadWhatsapp" name="whatsapp" class="form-input" placeholder="WhatsApp" autocomplete="tel" inputmode="tel" maxlength="20" required>
                 </div>
+                <div class="lead-field" style="display: none;" aria-hidden="true"><label for="leadEmpresaUrl">Empresa website</label><input type="text" id="leadEmpresaUrl" name="empresa_url" autocomplete="off" tabindex="-1"></div>
                 <button type="submit" id="btnSubmitLead" class="form-btn">
                     <span class="pt">Acessar</span>
                     <span class="en">Unlock My Access</span>
@@ -510,7 +513,7 @@
             <p style="margin-top: 18px; font-size: 0.9rem;">
                 <a href="#" onclick="fecharCadastro(event)" class="lead-modal-link"><span class="pt">Continuar sem cadastrar</span><span class="en">Continue without signing up</span><span class="es">Continuar sin registrarse</span></a>
                 <span style="color:#999;"> &middot; </span>
-                <a href="https://wa.me/5511947879779" target="_blank" class="lead-modal-link" rel="noopener"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
+                <a href="https://wa.me/5511947879779" target="_blank" class="lead-modal-link" rel="noopener noreferrer"><span class="pt">Falar no WhatsApp</span><span class="en">Chat on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
             </p>
         </div>
     </div>
@@ -544,7 +547,7 @@
         
         <!-- BOTÃO COM O LINK DO WHATSAPP ATUALIZADO -->
         <div style="margin-top: 30px;">
-            <a href="https://wa.me/5511947879779?text=Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20indica%C3%A7%C3%A3o%20de%20clientes" target="_blank" class="btn-urgente" style="padding: 15px 30px; font-size: 1rem;">
+            <a href="https://wa.me/5511947879779?text=Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20campanha%20de%20indica%C3%A7%C3%A3o%20de%20clientes" target="_blank" rel="noopener noreferrer" class="btn-urgente" style="padding: 15px 30px; font-size: 1rem;">
                 <i class="fab fa-whatsapp" style="margin-right: 10px;"></i>
                 <span class="pt">Falar com Consultor sobre a Campanha</span>
                 <span class="en">Speak with a Consultant about the Campaign</span>
@@ -585,7 +588,7 @@
                 </a>
             </div>
             <div style="font-size: 1.2rem;">
-                <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20falar%20com%20a%20TGROUP%20SOLUTIONS." target="_blank" style="color: var(--cor-texto); text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--cor-primaria)'" onmouseout="this.style.color='var(--cor-texto)'">
+                <a href="https://wa.me/5511947879779?text=Olá!%20Gostaria%20de%20falar%20com%20a%20TGROUP%20SOLUTIONS." target="_blank" rel="noopener noreferrer" style="color: var(--cor-texto); text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--cor-primaria)'" onmouseout="this.style.color='var(--cor-texto)'">
                     <i class="fab fa-whatsapp" style="color:var(--cor-primaria); margin-right: 8px;"></i> +55 11 94787-9779
                 </a>
             </div>
@@ -660,86 +663,123 @@ document.addEventListener('keydown', function (e) {
         });
 
 
+/*
+ * Hardening AppSec (TGROUP): allowlist de campos, validacao/sanitizacao,
+ * honeypot anti-bot, trava de envio duplicado e erro generico ao usuario.
+ */
+let leadEnviando = false;
+
+function limparTextoLimitado(valor, limite) {
+    const texto = String(valor == null ? '' : valor).replace(/\p{Cc}/gu, ' ').replace(/\s+/g, ' ').trim();
+    return texto.slice(0, limite);
+}
+
+function validarEmailBasico(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) && email.length <= 254;
+}
+
+function validarWhatsappBasico(whatsapp) {
+    const digitos = whatsapp.replace(/\D/g, '');
+    return digitos.length >= 10 && digitos.length <= 15;
+}
+
 async function registrarAcesso(e) {
-            e.preventDefault(); 
-            
-            const btnSubmit = document.getElementById('btnSubmitLead');
-            const textoOriginal = btnSubmit.innerHTML;
-            const nome = document.getElementById('leadNome').value.trim();
-            const email = document.getElementById('leadEmail').value.trim();
-            const empresa = document.getElementById('leadEmpresa').value.trim();
-            const whatsapp = document.getElementById('leadWhatsapp').value.trim();
-            if (!nome || !email || !empresa || !whatsapp) {
-                mostrarFeedbackLead('error', 'Por favor, preencha todos os campos para continuar.');
-                return;
-            }
-            btnSubmit.innerHTML = 'Processando...';
-            btnSubmit.disabled = true;
-            mostrarFeedbackLead('', '');
-            const payload = {
-                nome: nome,
-                email: email,
-                empresa: empresa,
-                whatsapp: whatsapp
-            };
+    e.preventDefault();
+    if (leadEnviando) return;
 
-            const supabaseUrl = 'https://dfjvowvakrouxuvgdxzk.supabase.co'; 
-            const pubKey = 'sb_publishable_kJzVbILzvRaQHpOUZRUCVQ_0Mn5S9bQ';
-            const anonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRmanZvd3Zha3JvdXh1dmdkeHprIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyMzg2OTcsImV4cCI6MjEwNTgxNDY5N30.4jYCUyISwz07KvLruT_m1zOUXAzBKG6BJFM39aMlBL4';
+    const btnSubmit = document.getElementById('btnSubmitLead');
+    if (!btnSubmit) return;
+    const nome = limparTextoLimitado(document.getElementById('leadNome').value, 120);
+    const email = limparTextoLimitado(document.getElementById('leadEmail').value, 254).toLowerCase();
+    const empresa = limparTextoLimitado(document.getElementById('leadEmpresa').value, 150);
+    const whatsapp = limparTextoLimitado(document.getElementById('leadWhatsapp').value, 20);
+    const honeypotEl = document.getElementById('leadEmpresaUrl');
+    const honeypot = honeypotEl ? String(honeypotEl.value || '').trim() : '';
+    if (honeypot) return;
 
-            try {
-                let response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
-                    method: 'POST',
-                    headers: {
-                        'apikey': pubKey,
-                        'Content-Type': 'application/json',
-                        'Prefer': 'return=minimal'
-                    },
-                    body: JSON.stringify(payload)
-                });
+    if (!nome || !email || !empresa || !whatsapp) {
+        mostrarFeedbackLead('error', 'Por favor, preencha todos os campos para continuar.');
+        return;
+    }
+    if (!validarEmailBasico(email)) {
+        mostrarFeedbackLead('error', 'Informe um e-mail válido para continuar.');
+        return;
+    }
+    if (!validarWhatsappBasico(whatsapp)) {
+        mostrarFeedbackLead('error', 'Informe um WhatsApp válido com DDD para continuar.');
+        return;
+    }
 
-                if (response.status === 401) {
-                    response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
-                        method: 'POST',
-                        headers: {
-                            'apikey': anonKey,
-                            'Authorization': `Bearer ${anonKey}`,
-                            'Content-Type': 'application/json',
-                            'Prefer': 'return=minimal'
-                        },
-                        body: JSON.stringify(payload)
-                    });
-                }
+    const btnOriginais = Array.prototype.map.call(btnSubmit.childNodes, function (n) { return n.cloneNode(true); });
+    leadEnviando = true;
+    btnSubmit.disabled = true;
+    btnSubmit.textContent = 'Processando...';
+    mostrarFeedbackLead('', '');
 
-                if (!response.ok) {
-                    let errData = null;
-                    try { errData = await response.json(); } catch (_) {}
-                    const codErro = errData ? String(errData.code || '') : '';
-                    const msgErro = (errData && (errData.message || errData.hint || errData.details)) || `Status HTTP ${response.status}`;
-                    if (response.status === 409 || codErro === '23505') {
-                        marcarModalVisto();
-                        try { localStorage.setItem('tgroup_acesso_liberado', 'true'); } catch (_) {}
-                        btnSubmit.innerHTML = 'Concluído!';
-                        mostrarFeedbackLead('success', 'Este e-mail já está cadastrado. Acesso liberado — bem-vindo de volta ao Ecossistema TGROUP!');
-                        setTimeout(function () { fecharCadastro(null); }, 1800);
-                        return;
-                    }
-                    throw new Error(msgErro);
-                }
+    const payload = {
+        nome: nome,
+        email: email,
+        empresa: empresa,
+        whatsapp: whatsapp
+    };
 
+    const supabaseUrl = 'https://dfjvowvakrouxuvgdxzk.supabase.co';
+    const pubKey = 'sb_publishable_kJzVbILzvRaQHpOUZRUCVQ_0Mn5S9bQ';
+    const anonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRmanZvd3Zha3JvdXh1dmdkeHprIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyMzg2OTcsImV4cCI6MjEwNTgxNDY5N30.4jYCUyISwz07KvLruT_m1zOUXAzBKG6BJFM39aMlBL4';
+
+    try {
+        let response = await fetch(supabaseUrl + '/rest/v1/leads', {
+            method: 'POST',
+            headers: {
+                'apikey': pubKey,
+                'Content-Type': 'application/json',
+                'Prefer': 'return=minimal'
+            },
+            body: JSON.stringify(payload)
+        });
+
+        if (response.status === 401) {
+            response = await fetch(supabaseUrl + '/rest/v1/leads', {
+                method: 'POST',
+                headers: {
+                    'apikey': anonKey,
+                    'Authorization': 'Bearer ' + anonKey,
+                    'Content-Type': 'application/json',
+                    'Prefer': 'return=minimal'
+                },
+                body: JSON.stringify(payload)
+            });
+        }
+
+        if (!response.ok) {
+            let errData = null;
+            try { errData = await response.json(); } catch (_) {}
+            const codErro = errData ? String(errData.code || '') : '';
+            if (response.status === 409 || codErro === '23505') {
                 marcarModalVisto();
                 try { localStorage.setItem('tgroup_acesso_liberado', 'true'); } catch (_) {}
-                btnSubmit.innerHTML = 'Concluído!';
-                mostrarFeedbackLead('success', 'Cadastro realizado com sucesso! Bem-vindo ao Ecossistema TGROUP.');
+                btnSubmit.textContent = 'Concluído!';
+                mostrarFeedbackLead('success', 'Este e-mail já está cadastrado. Acesso liberado — bem-vindo de volta ao Ecossistema TGROUP!');
                 setTimeout(function () { fecharCadastro(null); }, 1800);
-
-            } catch (error) {
-                console.error('Erro ao registrar lead no Supabase:', error);
-                btnSubmit.innerHTML = textoOriginal;
-                btnSubmit.disabled = false;
-                mostrarFeedbackLead('error', 'Não conseguimos registrar seus dados agora. Tente novamente em instantes ou fale com a gente no WhatsApp: (11) 94787-9779.');
+                return;
             }
+            throw new Error('Falha no registro do lead (HTTP ' + response.status + ').');
         }
+
+        marcarModalVisto();
+        try { localStorage.setItem('tgroup_acesso_liberado', 'true'); } catch (_) {}
+        btnSubmit.textContent = 'Concluído!';
+        mostrarFeedbackLead('success', 'Cadastro realizado com sucesso! Bem-vindo ao Ecossistema TGROUP.');
+        setTimeout(function () { fecharCadastro(null); }, 1800);
+
+    } catch (error) {
+        btnSubmit.disabled = false;
+        btnSubmit.replaceChildren.apply(btnSubmit, btnOriginais.map(function (n) { return n.cloneNode(true); }));
+        mostrarFeedbackLead('error', 'Não conseguimos registrar seus dados agora. Tente novamente em instantes ou fale com a gente no WhatsApp: (11) 94787-9779.');
+    } finally {
+        leadEnviando = false;
+    }
+}
 
 // Abertura automática do modal de captação (apenas visitantes humanos, uma vez por sessão)
         (function () {
@@ -759,8 +799,8 @@ async function registrarAcesso(e) {
         // Compatibilidade com URLs antigas com hash antigo: redireciona para as paginas reais
         (function () {
             var map = { payt: '/payment', payment: '/payment', imobt: '/imobt', 'imob-t': '/imobt', construt: '/construt', 'constru-t': '/construt', homeclubt: '/homeclubt', 'home-club-t': '/homeclubt', brandt: '/brandingt', 'branding-t': '/brandingt' };
-            var h = window.location.hash.replace('#', '');
-            if (map[h]) window.location.replace(map[h]);
+            var h = window.location.hash.replace('#', '').toLowerCase();
+            if (h && Object.prototype.hasOwnProperty.call(map, h)) window.location.replace(map[h]);
         })();
     </script>
 </body>
